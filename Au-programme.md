@@ -10,7 +10,7 @@
 + Un exemple
 + Showcase
 + Les librairies
-+ Mise en place (téléchargement, interface, référence, ressources...)
++ Mise en place (téléchargement, interface, référence, ressources...).[Processing 3.0](https://github.com/processing/processing/wiki/Changes-in-3.0)
 
 ###Notions de base
 + Structure et lecture d'un programme
