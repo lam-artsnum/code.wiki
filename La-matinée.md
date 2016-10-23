@@ -3,7 +3,7 @@
 + En quoi cela vous concerne-t-il? 
 + Un rapide panorama des principaux langages dont vous entendrez parler: HTML, CSS, Javascript, PHP, Java, Python, Perl.. mais aussi Graphviz (.dot), Markdown, MediaWiki..;
 + Quels sont les principes de base? (le code avant l'ordinateur - instructions)
-+ [Sol Le witt](https://www.google.be/search?espv=2&biw=1020&bih=803&tbm=isch&sa=1&q=sol+le+witt+wall+drawing+&oq=sol+le+witt+wall+drawing+&gs_l=img.3...13444.13444.0.13581.0.0.0.0.0.0.0.0..0.0....0...1c.1.64.img..0.0.0.4xKywaEGZVc), Baldessari, [Morellet](https://www.youtube.com/watch?v=Cd7-rJ-K0Dc).. (6 répartitions aléatoires de 4 carrés noirs et blanc d'après les chiffres pairs et impairs du nombre PI)  
++ [Sol Le witt](https://www.google.be/search?espv=2&biw=1020&bih=803&tbm=isch&sa=1&q=sol+le+witt+wall+drawing+&oq=sol+le+witt+wall+drawing+&gs_l=img.3...13444.13444.0.13581.0.0.0.0.0.0.0.0..0.0....0...1c.1.64.img..0.0.0.4xKywaEGZVc), Baldessari, [Morellet](https://www.youtube.com/watch?v=Cd7-rJ-K0Dc).. (6 répartitions aléatoires de 4 carrés noirs et blanc d'après les chiffres pairs et impairs du nombre PI)+ [Allan McCollum](http://theshapesproject.com/)- [The Shapes project](http://www.micheledidier.com/index.php/fr/mfc-expositions/mfc-archives/mfc-exposition-allan-mccollum.html)
   
 ![](http://investigacion.itacabcn.com/img/maeda.jpg)   
 Design by numbers  
@@ -102,6 +102,12 @@ void keyPressed() {
 + Les méthodes
 
 ###Les librairies
+
+###Pour aller plus loin
++ Processing, le code comme outil de création
++ Learning Processing
++ Design génératif
++ Le web
 
 ###Images
 + Les images
