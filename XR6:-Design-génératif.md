@@ -1,3 +1,4 @@
+![](http://www.interactionblog.com/wp-content/uploads/2011/03/MITmediaLab3.jpg)
 En utilisant les formes simples, variables conditions etc...
 Créez un logo, un signe pour ce workshop.
 Vous devez utiliser des variables
