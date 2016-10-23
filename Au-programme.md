@@ -3,11 +3,14 @@
 + En quoi cela vous concerne-t-il? 
 + Un rapide panorama des principaux langages dont vous entendrez parler: HTML, CSS, Javascript, PHP, Java, Python, Perl.. mais aussi Graphviz (.dot), Markdown, MediaWiki..;
 + Quels sont les principes de base? (le code avant l'ordinateur - instructions)
-+ Sol Le witt, Baldessari, [Morellet](https://www.youtube.com/watch?v=Cd7-rJ-K0Dc).. (6 répartitions aléatoires de 4 carrés noirs et blanc d'après les chiffres pairs et impairs du nombre PI)
++ Sol Le witt, Baldessari, [Morellet](https://www.youtube.com/watch?v=Cd7-rJ-K0Dc).. (6 répartitions aléatoires de 4 carrés noirs et blanc d'après les chiffres pairs et impairs du nombre PI)    
+![](http://investigacion.itacabcn.com/img/maeda.jpg)   
+Design by numbers  
+  
+##Processing    
 
-##Processing
-###Introduction
-+ Processing et P5js, une filiation.. (Caps Design by numbers, [P5](https://en.wikipedia.org/wiki/Processing_(programming_language)), P5js, Arduino..)
+###Introduction 
++ Processing et P5js, une filiation.. (https://en.wikipedia.org/wiki/Processing_(programming_language)), P5js, Arduino..) [Paul Rand](https://en.wikipedia.org/wiki/Paul_Rand) / [Ikko Tanaka](https://www.google.be/search?q=ikko+tanaka&espv=2&biw=2550&bih=1320&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjLuY-t1srPAhWJrxoKHdyPAagQ_AUIBigB) > John Maeda (Design by numbers) > Ben Fry & Casey Reas (Processing) > Lauren McCarthy (P5js)
 + Un exemple
 + Showcase (Particles..)
 + Les librairies
@@ -65,4 +68,3 @@ void keyPressed() {
 ###Les tableaux
 
 ###P5js
-
