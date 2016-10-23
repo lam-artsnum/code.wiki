@@ -14,10 +14,13 @@ une image de 100px de haut de de 100px de large comporte 100 * 100 pixels, soit 
 
 ## profondeur
 
+[[img/lena_bw.png]]
+[[img/lena_grey.jpg]]
+
 * 1 bits
 * 8 bits
 
-Comment représente t-on les couleurs?
+## Comment représente t-on les couleurs?
 
 * Binaire
 * Hexadecimal
@@ -25,9 +28,12 @@ Comment représente t-on les couleurs?
 
 ## canaux
 
-* 1 canal
-* 3 canaux
-* 4 canaux
+[[img/lena_grey.jpg]]
+[[img/lena_rgb.jpg]]
+
+* 1 canal (Niveaux de gris)
+* 3 canaux (RVB)
+* 4 canaux (CMJN)
 * ...
 
 ## Lectures
