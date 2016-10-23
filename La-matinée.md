@@ -85,7 +85,8 @@ void draw() {
 + Les opérateurs logiques
 + keyPressed, [Save](https://processing.org/reference/save_.html) (save("nomPrenom-option.png");)
 
-`Ex.3 - Création d'images`
+`Ex.3 - Damier`
+`Ex.4 - Création d'images(3)`
 
 ```processing
 void setup() {
@@ -104,7 +105,6 @@ void keyPressed() {
 + Les boucles (for, while..)
 + Interactivité
 
-`Ex.4 - Damier`
 
 ###Export
 + Exporter à la volée (png, PDF..)
