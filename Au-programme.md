@@ -24,7 +24,7 @@
 + Courbes de Bezier
 + Couleurs (rgba, stroke, fill, srokeWeight, smooth)
 + Random
-+ // Le texte (text)
++ Le texte (text) > [output file](https://processing.org/reference/PrintWriter.html)
 + Les variables (déclaration, assignation, variables natives, PImage..)
 + Les conditions
 + Les opérateurs logiques
