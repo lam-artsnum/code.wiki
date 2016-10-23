@@ -16,6 +16,7 @@ Mais aussi..
 
 Et peut-être..
 + P5js (+HTML/CSS)
++ Arduino
 + Les listes (tableaux)
 + Les fonctions
-+ LEs objets
++ Les objets
