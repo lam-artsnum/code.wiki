@@ -28,7 +28,7 @@
 + Les variables (déclaration, assignation, variables natives, PImage..)
 + Les conditions
 + Les opérateurs logiques
-+ keyPressed, Save
++ keyPressed, Save (save("nomPrenom-option.png");)
 + Les boucles (for, while..)
 + Interactivité
 + Exporter à la volée (png, PDF..)
