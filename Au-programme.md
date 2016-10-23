@@ -33,6 +33,19 @@
 + Les conditions
 + Les opérateurs logiques
 + keyPressed, [Save](https://processing.org/reference/save_.html) (save("nomPrenom-option.png");)
+```processing
+void setup() {
+  size(600,400);
+}
+void draw() {
+  background(255);
+  rect(50,50,mouseX,mouseY);
+}
+void keyPressed() {
+  save("nomPrenom-option.png");
+  exit();
+}
+```
 ###Boucles
 + Les boucles (for, while..)
 + Interactivité
