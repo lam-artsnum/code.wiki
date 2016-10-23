@@ -4,6 +4,7 @@
 + Un rapide panorama des principaux langages dont vous entendrez parler: HTML, CSS, Javascript, PHP, Java, Python, Perl.. mais aussi Graphviz (.dot), Markdown, MediaWiki..;
 + Quels sont les principes de base? (le code avant l'ordinateur - instructions)
 + [Sol Le witt](https://www.google.be/search?espv=2&biw=1020&bih=803&tbm=isch&sa=1&q=sol+le+witt+wall+drawing+&oq=sol+le+witt+wall+drawing+&gs_l=img.3...13444.13444.0.13581.0.0.0.0.0.0.0.0..0.0....0...1c.1.64.img..0.0.0.4xKywaEGZVc), Baldessari, [Morellet](https://www.youtube.com/watch?v=Cd7-rJ-K0Dc).. (6 répartitions aléatoires de 4 carrés noirs et blanc d'après les chiffres pairs et impairs du nombre PI)+ [Allan McCollum](http://theshapesproject.com/)- [The Shapes project](http://www.micheledidier.com/index.php/fr/mfc-expositions/mfc-archives/mfc-exposition-allan-mccollum.html)+ [ceci](http://allanmccollum.net/allanmcnyc/gasparina/mccollum_gasparina.html)
++ Les outils, éditeurs etc.
   
 ![](http://investigacion.itacabcn.com/img/maeda.jpg)   
 Design by numbers  
@@ -63,7 +64,9 @@ void draw() {
 + Structure et lecture d'un programme
 + La console (print, println)
 + Les commentaires et la syntaxe
-+ [Premier output vers un fichier txt](https://processing.org/reference/createWriter_.html)  
++ [Premier output vers un fichier txt](https://processing.org/reference/createWriter_.html) 
+
+`Ex.1.1 - Texte` 
 
 ###Formes simples   
 + Le système de coordonnées
@@ -73,13 +76,17 @@ void draw() {
 ###Couleur
 + Couleurs (rgba, stroke, fill, srokeWeight, smooth)
 + Random
-+ Le texte (text) > [output file](https://processing.org/reference/PrintWriter.html)
+
+`Ex.2 - Formes simples / statiques`
 
 ###Variables, condition, opérateurs logiques
 + Les variables (déclaration, assignation, variables natives, PImage..)
 + Les conditions
 + Les opérateurs logiques
 + keyPressed, [Save](https://processing.org/reference/save_.html) (save("nomPrenom-option.png");)
+
+`Ex.3 - Création d'images`
+
 ```processing
 void setup() {
   size(600,400);
@@ -97,6 +104,8 @@ void keyPressed() {
 + Les boucles (for, while..)
 + Interactivité
 
+`Ex.4 - Damier`
+
 ###Export
 + Exporter à la volée (png, PDF..)
 + Les méthodes
@@ -104,6 +113,8 @@ void keyPressed() {
 ###Les librairies.  
 
 ###Retour sur Morellet et Baldessari
+
+`Ex.5 - Retour sur Morellet et Baldessari`
 
 ###Pour aller plus loin
 + Processing, le code comme outil de création
