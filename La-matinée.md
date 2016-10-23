@@ -106,7 +106,51 @@ void keyPressed() {
 + Interactivité
 
 
-###Export
+
+###Exporter au format PDF / ouvrir dans Inkscape ou Illustrator   
+https://processing.org/reference/libraries/pdf/   
+Voir aussi la section INPUT dans la [reference](https://processing.org/reference/) Processing
+
+```processing   
+import processing.pdf.*;
+
+int x1;
+int y1;
+int x2;
+int y2;
+
+void setup() {
+  size(800,600);
+  beginRecord(PDF, "lignes.pdf"); 
+  strokeWeight(0.5);
+}
+
+void draw() {
+  fill(random(255),random(255),random(255));
+  x1 = round(random(15,width-15));
+  y1 = round(random(15,height-15));
+  x2 = round(random(15,width-15));
+  y2 = round(random(15,height-15));
+  stroke(0,180);// valeur de gris, opacité
+  line(x1,y1,x2,y2);
+  noStroke();
+  ellipse(x1,y1,8,8);
+  ellipse(x2,y2,8,8);
+  /* avec une boucle for()
+  for (int i=0;i<1500;i++) {
+  }
+  */
+}
+
+void keyPressed() {
+  endRecord();
+  stop();
+}
+```   
+
+![](https://twenty2.net/wordpress/wp-content/uploads/2012/08/8_22_12_sol_sign.jpg)
+
+
 + Exporter à la volée (png, PDF..)
 + Les méthodes
 
