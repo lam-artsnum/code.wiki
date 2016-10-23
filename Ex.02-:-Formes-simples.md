@@ -4,5 +4,5 @@
 > Choisissez un élément(jour) du Livre du temps de Lygia Pape (voir ci-dessus).   
 Quelles seraient les instructions à rédiger dans Processing pour obtenir ce même élément?   
 + Notez la référence de votre élément dans l'image (position dans la largeur, position dans la hauteur).  
-+ Essayez de le réaliser avec Processing.
-+ Créez un nouvel item
++ Essayez de le réaliser avec Processing. [Sauvez votre image](https://processing.org/reference/save_.html)
++ Créez un nouvel item [Sauvez votre image](https://processing.org/reference/save_.html)
