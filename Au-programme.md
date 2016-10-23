@@ -23,10 +23,12 @@
 + Formes simples et premières variables (line, rect, ellipse..)
 + Courbes de Bezier
 + Couleurs (rgba, stroke, fill, srokeWeight, smooth)
++ Random
 + // Le texte (text)
 + Les variables (déclaration, assignation, variables natives, PImage..)
 + Les conditions
 + Les opérateurs logiques
++ keyPressed, Save
 + Les boucles (for, while..)
 + Interactivité
 + Exporter à la volée (png, PDF..)
