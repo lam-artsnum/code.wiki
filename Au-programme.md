@@ -3,7 +3,8 @@
 + En quoi cela vous concerne-t-il? 
 + Un rapide panorama des principaux langages dont vous entendrez parler: HTML, CSS, Javascript, PHP, Java, Python, Perl.. mais aussi Graphviz (.dot), Markdown, MediaWiki..;
 + Quels sont les principes de base? (le code avant l'ordinateur - instructions)
-+ Sol Le witt, Baldessari, [Morellet](https://www.youtube.com/watch?v=Cd7-rJ-K0Dc).. (6 répartitions aléatoires de 4 carrés noirs et blanc d'après les chiffres pairs et impairs du nombre PI)    
++ Sol Le witt, Baldessari, [Morellet](https://www.youtube.com/watch?v=Cd7-rJ-K0Dc).. (6 répartitions aléatoires de 4 carrés noirs et blanc d'après les chiffres pairs et impairs du nombre PI)  
+  
 ![](http://investigacion.itacabcn.com/img/maeda.jpg)   
 Design by numbers  
   
