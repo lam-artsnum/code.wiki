@@ -1,3 +1,4 @@
+![](https://twenty2.net/wordpress/wp-content/uploads/2012/08/8_22_12_sol_sign.jpg)
 ##Le code
 + Qu'entend-t-on par 'code' ?
 + En quoi cela vous concerne-t-il? 
@@ -148,7 +149,6 @@ void keyPressed() {
 }
 ```   
 
-![](https://twenty2.net/wordpress/wp-content/uploads/2012/08/8_22_12_sol_sign.jpg)
 
 
 + Exporter à la volée (png, PDF..)
