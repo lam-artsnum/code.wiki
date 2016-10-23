@@ -1,7 +1,6 @@
 ###Le code
 + Qu'entend-t-on par 'code' ?
 + En quoi cela vous concerne-t-il?
-+ Quelles sont les différentes 'interfaces' et outils utilisés en programmation?
 + Un rapide panorama des principaux langages dont vous entendrez parler
 + Quels sont les principes de base? (le code avant l'ordinateur)
 
