@@ -101,7 +101,9 @@ void keyPressed() {
 + Exporter à la volée (png, PDF..)
 + Les méthodes
 
-###Les librairies
+###Les librairies.  
+
+###Retour sur Morellet et Baldessari
 
 ###Pour aller plus loin
 + Processing, le code comme outil de création
