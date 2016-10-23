@@ -6,6 +6,7 @@
 + [Atom.io] (https://atom.io/)
 + Gimp
 + jsFiddle
++ GraphViz
 + Markdown (syntaxe) > [Plus d'info](https://github.com/nbieva/getting-started/wiki/Markdown)
 
 #Tutoriels
