@@ -52,7 +52,9 @@ void keyPressed() {
 ###Export
 + Exporter à la volée (png, PDF..)
 + Les méthodes
+###Les librairies
 ###Images
 + Les images
-+ Les listes
+###Les tableaux
+###P5js
 
