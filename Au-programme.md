@@ -22,7 +22,7 @@
 + Premier output vers un fichier txt
 ###Formes simples
 + Le système de coordonnées
-+ Formes simples et premières variables (line, rect, ellipse..)
++ Formes simples et premières variables (line, rect, ellipse..) + [Shapes](https://processing.org/reference/beginShape_.html)
 + Courbes de Bezier
 ###Couleur
 + Couleurs (rgba, stroke, fill, srokeWeight, smooth)
