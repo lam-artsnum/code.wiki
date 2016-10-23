@@ -12,4 +12,4 @@ Qu'est ce qu'un media numérique? Nous allons ici tenter de répondre à cette q
     * d'augmenter et d'hybrider les médias traditionnels
     * de les manipuler en utilisant des processus issus de différents champs (exemple: traiter des images à l'aide de filtres comme du son)
 
-![Table ascii](https://upload.wikimedia.org/wikipedia/commons/7/7b/Ascii_Table-nocolor.svg)
+![Table ascii](https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/ASCII-Table.svg/591px-ASCII-Table.svg.png?uselang=fr)
