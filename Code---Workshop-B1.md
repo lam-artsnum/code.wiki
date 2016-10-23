@@ -1,5 +1,6 @@
 ![Andy Warhol, Do It Yourself](http://www.post-gazette.com/image/2016/05/13/ca0,0,1500,1079/DYISailboats.jpg)   
-A. Warhol, Do It Yourself Sailboats
+A. Warhol, Do It Yourself Sailboats  
+(Paint by numbers)
 
 #Code / Workshop B1
 Le workshop est organisé sur une journée et vise à vous familiariser avec les principes de base de la programmation, ainsi qu'à interroger la nature de l'image numérique.
