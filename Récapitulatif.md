@@ -4,8 +4,8 @@
 + Modifier les **couleurs** de contour et remplissage (+ autres paramètres)
 + **Déplacer/Animer** une forme ou ligne
 + **Interagir** avec la souris et le clavier
-+ **Exporter** en PDF
-+ Sauver en PNG ou JPG
++ **Enregistrer** un PDF
++ Sauver une image en PNG ou JPG
 
 Mais aussi..
 + Vérifier l'état d'une variable dans la console
@@ -13,3 +13,9 @@ Mais aussi..
 + Gérer les **conditions**
 + Gérer les **boucles**
 + Ce qu'est une librairie
+
+Et peut-être..
++ P5js (+HTML/CSS)
++ Les listes (tableaux)
++ Les fonctions
++ LEs objets
