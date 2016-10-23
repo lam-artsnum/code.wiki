@@ -2,7 +2,8 @@
 
 ## Brief
 
-Concevoir sur papier quadrillé un motif noir et blanc uniquement. Décrire la logique de votre [[algorithme]] pour recréer ce motif. Lorsque vous êtes satisfait, le retranscrire en code à l'aide du gabarit ci-dessous. Note: il est possible de traduire ce code en javascript par cohérence avec le reste du workshop. 
+Concevoir sur papier quadrillé un motif noir et blanc uniquement. Décrire la logique de votre [[algorithme]] pour recréer ce motif. Lorsque vous êtes satisfait, le retranscrire en code à l'aide du gabarit ci-dessous.
+
 
 ```python
 data = []
