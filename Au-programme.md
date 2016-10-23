@@ -12,8 +12,48 @@ Design by numbers
 
 ###Introduction 
 + Processing et P5js, une filiation.. (https://en.wikipedia.org/wiki/Processing_(programming_language)), P5js, Arduino..) [Paul Rand](https://en.wikipedia.org/wiki/Paul_Rand) / [Ikko Tanaka](https://www.google.be/search?q=ikko+tanaka&espv=2&biw=2550&bih=1320&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjLuY-t1srPAhWJrxoKHdyPAagQ_AUIBigB) > John Maeda (Design by numbers) > Ben Fry & Casey Reas (Processing) > Lauren McCarthy (P5js)
-+ Un exemple
-+ Showcase (Particles..)
+
+```processing
+//Déclaration des variables
+
+void setup() {
+  //Initialisation du programme. Se joue une seule fois.
+}
+
+void draw() {
+  //Boucle du programme. Se joue en boucle.
+}
+```
+Ou, un peu plus complexe:   
+
+```processing
+// Déclaration des variables
+int largeur;
+int hauteur;
+
+//Initialise le programme
+void setup() {
+  size(600,400);
+  // Assignation de valeurs aux variables
+  largeur = 50;
+  hauteur = 25;
+  noStroke();
+}
+
+// Boucle du programme
+void draw() {
+  rectMode(CENTER);
+  rect(width/2, height/2, largeur, hauteur);
+  if (keyPressed) {
+    largeur = largeur+1;
+    hauteur += 1;
+  } else if (mousePressed) { 
+    largeur -= 1;
+    hauteur -= 1;
+  }
+}
+```
++ Showcase ([Prototyp-o](https://framablog.org/2014/04/22/prototypo-vos-polices-sur-mesure/) + [ici](https://www.prototypo.io/), [MIT id](http://www.thegreeneyl.com/mit-media-lab-identity-1), [Fragmanted memory](https://phillipstearns.wordpress.com/fragmented-memory/) + Particles..)
 + Les librairies
 + Q
 + References, ressources et documentation
