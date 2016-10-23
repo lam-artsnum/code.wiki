@@ -3,6 +3,8 @@ Mises en pratique et ateliers
 ## Images bitmap et tableaux
 
 * [[Qu'est ce qu'un media numérique?]]
+* [[Qu'est ce qu'une image numérique?]]
+* [[Introduction à Python]]
 * Session 1: [[création de motifs]]
 * Session 2: [[filtres d'images]]
 
