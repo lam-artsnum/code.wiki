@@ -3,4 +3,5 @@
     * [[La matinée]]
         * [[Récapitulatif]]
     * [[L'après-midi]]
+* [[Connections...]]
 * [[Ressources]]
