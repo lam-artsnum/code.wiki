@@ -14,4 +14,6 @@ Qu'est ce qu'un media numérique? Nous allons ici tenter de répondre à cette q
 
 ![Table ascii](https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/ASCII-Table.svg/591px-ASCII-Table.svg.png?uselang=fr)
 
+![Jacob Leupold Counting fingers table year 1727](https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Jacob_Leupold_Counting_fingers_table_year_1727.jpg/490px-Jacob_Leupold_Counting_fingers_table_year_1727.jpg)
+
 [Explication de l'arithmetique binaire par Liebniz](http://www.leibniz-translations.com/binary.htm)
