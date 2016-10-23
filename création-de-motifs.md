@@ -1,4 +1,4 @@
-[Bitop](http://0xa.kuri.mu/2011/10/09/bitop-videos/)
+[![Bitop](https://i.ytimg.com/vi/8EMDXTQxPUY/maxresdefault.jpg)](http://0xa.kuri.mu/2011/10/09/bitop-videos/)
 
 ## Brief
 
