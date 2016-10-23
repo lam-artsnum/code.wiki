@@ -1,8 +1,6 @@
-[Bitop](http://0xa.kuri.mu/2011/10/09/bitop-videos/)
-
 ## Brief
 
-Concevoir sur papier quadrillé un motif noir et blanc uniquement. Décrire la logique de votre algorithme pour recréer ce motif. Lorsque vous êtes satisfait, le retranscrire en code à l'aide du gabarit ci-dessous. Note: il est possible de traduire ce code en javascript par cohérence avec le reste du workshop. 
+Concevoir sur papier quadrillé un motif noir et blanc uniquement. Décrire la logique de votre [[algorithme]] pour recréer ce motif. Lorsque vous êtes satisfait, le retranscrire en code à l'aide du gabarit ci-dessous. Note: il est possible de traduire ce code en javascript par cohérence avec le reste du workshop. 
 
 ```python
 data = []
@@ -16,3 +14,7 @@ file.write(out)
 ```
 
 Lorsque vous êtes satisfait (ou blasé), on passe à la couleur.
+
+## Reférences:
+
+* [Bitop](http://0xa.kuri.mu/2011/10/09/bitop-videos/)
