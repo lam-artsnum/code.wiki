@@ -11,3 +11,5 @@ Qu'est ce qu'un media numérique? Nous allons ici tenter de répondre à cette q
 * La conséquence est qu'à travers le numérique, il est possible:
     * d'augmenter et d'hybrider les médias traditionnels
     * de les manipuler en utilisant des processus issus de différents champs (exemple: traiter des images à l'aide de filtres comme du son)
+
+![Table ascii](https://upload.wikimedia.org/wikipedia/commons/7/7b/Ascii_Table-nocolor.svg?uselang=fr)
