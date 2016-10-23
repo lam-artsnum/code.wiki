@@ -4,3 +4,4 @@ Vous devez utiliser des variables
 Utiliser des sliders
 Exporter 10 images (PDF + PNG)
 Trouvez dans la reference Processing comment afficher du texte dans un sketch.
+Jouez avec autant d'éléments de la référence que nécessaire.
