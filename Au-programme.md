@@ -53,7 +53,7 @@ void draw() {
   }
 }
 ```
-+ Showcase ([Prototyp-o](https://framablog.org/2014/04/22/prototypo-vos-polices-sur-mesure/) + [ici](https://www.prototypo.io/), [MIT id](http://www.thegreeneyl.com/mit-media-lab-identity-1), [Fragmanted memory](https://phillipstearns.wordpress.com/fragmented-memory/) + Particles..)
++ Showcase ([Prototyp-o](https://framablog.org/2014/04/22/prototypo-vos-polices-sur-mesure/) + [ici](https://www.prototypo.io/), [MIT id](http://www.thegreeneyl.com/mit-media-lab-identity-1), [Fragmanted memory](https://phillipstearns.wordpress.com/fragmented-memory/), [Fluid Leaves](http://reinoudvanlaar.nl/project/leavespattern/), [Ball droppings](http://balldroppings.com/js/), [COP15](http://www.okdeluxe.co.uk/cop15/), Etc..+ Particles..)
 + Les librairies
 + Q
 + References, ressources et documentation
