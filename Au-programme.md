@@ -63,7 +63,7 @@ void draw() {
 + Structure et lecture d'un programme
 + La console (print, println)
 + Les commentaires et la syntaxe
-+ Premier output vers un fichier txt   
++ [Premier output vers un fichier txt](https://processing.org/reference/createWriter_.html)  
 
 ###Formes simples   
 + Le système de coordonnées
