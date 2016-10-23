@@ -1,0 +1,102 @@
+![](https://textarthistory.files.wordpress.com/2015/11/darboven.png)  
+[Hanne Darboven](http://www.hanne-darboven.org/index3322.html?lang=en)    
+
+
++ [Carl Andre](https://www.google.be/search?q=carl+andre+poems&espv=2&biw=1616&bih=1285&tbm=isch&tbo=u&source=univ&sa=X&sqi=2&ved=0ahUKEwibtYPJvb_PAhUBWBQKHaXgDdIQsAQIIg#imgrc=_)
++ [Marcel Broodthaers](http://bit.ly/2dnBrvs)
++ Hanne Darboven
++ François Morellet
++ On Kawara
++ Roman Opalka
++ François Rouan
++ Manfred Mohr
++ Sol Le Witt
++ Fluxus
++ Josef Albers (+Itten, etc.)
++ Kandinsky+Bauhaus
++ Aurélie Nemours
++ Niele Toroni
+
+![François Rouan](https://artaquitaine.fr/formulaires/uploads/48.jpg)  
+[François Rouan](http://bit.ly/2dZfn8z)
+-
+http://www.liaworks.com/theprojects/monochromes/ .   
+
+
+
+http://balldroppings.com/js/
+
+
+Manipuler/générer du texte
+Manipuler/générer des images
+..du son
+..de la video en temps réel
+..des données brutes
+
+
+XR6s .  
+Recréer son atlas à l'usage des artistes et des militaires
+
+Norman McLaren, Synchromy 
+http://www.youtube.com/watch?v=fq7m4ame3pI
+http://www.youtube.com/watch?v=2VrnXw9waJI
+
+## Flavien Berger (glitch)
+[![Flavien Berger](https://i.ytimg.com/vi/dqyJin_5xT8/maxresdefault.jpg)](https://www.youtube.com/watch?v=dqyJin_5xT8)
+
+## Bitop (bits, binaire, boucle, iteration)
+[![Bitop](https://i.ytimg.com/vi/8EMDXTQxPUY/maxresdefault.jpg)](http://0xa.kuri.mu/2011/10/09/bitop-videos/)
+
+## Paul Sharits
+
+[![Paul Sharits, "Shutter Interface," 1975.](https://i.ytimg.com/vi/Syjw1hJAADg/hqdefault.jpg)](https://www.youtube.com/watch?v=Syjw1hJAADg)
+
+![](https://www.si.edu/content/tbma/images/HMSG_Sharits2_sm.jpg)
+
+Combinaisons, permutations, additions
+
+[![Dots 1 & 2 (1965)](https://a.ltrbxd.com/resized/film-poster/2/8/2/4/7/1/282471-dots-1-2-0-230-0-345-crop.jpg?k=e40737f1ec)](https://ubuvideo.memoryoftheworld.org/fluxfilm_27_sharits.mp4)
+
+![Declarative Mode 3A, 1976-77](https://www.burchfieldpenney.org/image/?action=resize&m_w=1261&m_h=445&path=/files/images/objects/1988.022.3A.jpg)
+
+## Norman McLaren
+
+[![Synchromy - Norman McLaren](https://i.ytimg.com/vi/UmSzc8mBJCM/hqdefault.jpg)](https://www.youtube.com/watch?v=UmSzc8mBJCM)
+
+## Bernard Tschumi
+
+![](https://s-media-cache-ak0.pinimg.com/564x/16/c1/cc/16c1cc37fe29b6ceb8477100cc8ab2fe.jpg)
+
+## Zdeněk Sýkora
+
+![](http://www.olmuart.cz/gfx/contentimg/0400_2560.jpg)
+
+## Et aussi
+
++ Alva Noto
++ Ryoji Ikeda
++ Erkii Kurenniemi
+    + https://www.youtube.com/watch?v=DGM9dIXGn14
+    + https://www.youtube.com/watch?v=Kya0_F4R_4Y
+    + https://www.youtube.com/watch?v=xOz7uMM0lLo
+    + https://www.youtube.com/watch?v=r67d2DUXVm0
+    + https://www.youtube.com/watch?v=Sj2733mvbow
++ Vasulkas: Computer Images
+    + https://www.youtube.com/watch?v=u9bPsYWUGS0
++ Brion Gysin
+   + https://www.youtube.com/watch?v=Hw9dmLCdgyI
+
++ http://radicalart.info/concept/brecht/index.html
++ Dan Flavin
++ Kelly Ellsworth
++ Bridget Riley
++ Karl gerstner
++ [Max Bill](http://thinkingform.com/2012/12/24/thinking-max-bill-12-22-1908/)    
+
+## [On Kawara](http://www.widewalls.ch/artist/on-kawara/)   
+![On Kawara](http://65.media.tumblr.com/3796531ebd3f9359421918000f7c428a/tumblr_n8jdb0fnV71rgnm98o1_1280.jpg)   
+![](http://md1.libe.com/photo/662299-card31.jpg?modified_at=1405084608&width=750)
+![](https://s-media-cache-ak0.pinimg.com/originals/71/2b/e4/712be4e0d6571a0dbafde5c981605168.jpg)
+![](http://www.artwiki.fr/files/OnKawara/onkawaratwitter_20141205151450_20150125161413.jpg)   
+####Rafael Rozendaal    
+![](http://nicolasbieva.be/wp-content/uploads/2016/10/rrfood.png)
