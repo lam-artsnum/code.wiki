@@ -6,6 +6,4 @@ Quelles seraient les instructions à rédiger dans Processing pour obtenir ce m�
 + Notez la référence de votre élément dans l'image (position dans la largeur, position dans la hauteur).  
 + Notez ensuite vos instructions sur un papier en les formulant en français. 
 + Tentez ensuite de les rédiger dans Processing. 
-
-
-Concevez une horloge  
++ Créez un nouvel item
