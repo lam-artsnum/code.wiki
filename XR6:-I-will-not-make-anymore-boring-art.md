@@ -10,3 +10,6 @@ void draw() {
 ```
 
 ![](http://archive.wattis.org/sites/default/files/images/2011/12/Baldessari_4.jpg)
+
+Créez un canevas de 1100x600px. Sur un fond gris (presque noir) écrivez en gris (presque blanc) " I will not make anymore boring art" autant de fois qu'il le faudra pour "remplir" le canevas, sachant que chaque phrase doit venir s'écrire sous la précédente (20px) et qu'une nouvelle colonne doit être créée chaque fois que le bas du canevas est atteint (+220px).
+Lorsque l'avant-dernière phrase est écrite, un fichier PNG doit être enregistré (nomPrenom.png) et le programme doit s'arrêter. (ou quitter)
