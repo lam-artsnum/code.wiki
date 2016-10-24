@@ -67,10 +67,7 @@ void draw() {
 ###Notions de base
 + Structure et lecture d'un programme
 + La console (print, println)
-+ Les commentaires et la syntaxe
-+ [Premier output vers un fichier txt](https://processing.org/reference/createWriter_.html) 
-
-`Ex.1.1 - Texte` 
++ Les commentaires et la syntaxe 
 
 ###Formes simples   
 + Le système de coordonnées
@@ -81,7 +78,7 @@ void draw() {
 + Couleurs (rgba, stroke, fill, srokeWeight, smooth)
 + Random
 
-`Ex.2 - Formes simples / statiques`
+`Ex. Formes simples / statiques`
 
 ![](http://md1.libe.com/photo/662299-card31.jpg?modified_at=1405084608&width=750)
 
@@ -91,8 +88,8 @@ void draw() {
 + Les opérateurs logiques
 + keyPressed, [Save](https://processing.org/reference/save_.html) (save("nomPrenom-option.png");)
 
-`Ex.3 - Damier`
-`Ex.4 - Création d'images(3)`
+`Ex. Damier`
+`Ex. Création d'images`
 
 ```processing
 void setup() {
@@ -107,11 +104,10 @@ void keyPressed() {
   exit();
 }
 ```
-###Boucles
-+ Les boucles (for, while..)
-+ Interactivité
 
++ [Output vers un fichier txt](https://processing.org/reference/createWriter_.html) 
 
+`Ex. Texte`
 
 ###Exporter au format PDF / ouvrir dans Inkscape ou Illustrator   
 https://processing.org/reference/libraries/pdf/   
@@ -155,6 +151,9 @@ void keyPressed() {
 ```   
 
 
+###Boucles
++ Les boucles (for, while..)
++ Interactivité
 
 + Exporter à la volée (png, PDF..)
 + Les méthodes
