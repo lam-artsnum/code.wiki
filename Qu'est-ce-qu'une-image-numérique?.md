@@ -28,6 +28,8 @@ une image de 100px de haut de de 100px de large comporte 100 * 100 pixels, soit 
 * Hexadecimal
 * Decimal
 
+(Demo éditeur hexadecimal)
+
 ## canaux
 
 [[img/lena_grey.jpg]]
