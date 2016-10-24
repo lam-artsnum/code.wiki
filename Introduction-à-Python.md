@@ -81,5 +81,10 @@ ma_liste = sorted(ma_liste)
 
 [![asciicast](https://asciinema.org/a/33cg5nqzk1fylf14v7qb8231g.png)](https://asciinema.org/a/33cg5nqzk1fylf14v7qb8231g)
 
+#### Index de liste
+
+[![asciicast](https://asciinema.org/a/55g8ftbde4xajg7t7uwr29es6.png)](https://asciinema.org/a/55g8ftbde4xajg7t7uwr29es6)
+
 #### boucles
 
+[![asciicast](https://asciinema.org/a/3lukuyb4ccy16gl16p2z94ckd.png)](https://asciinema.org/a/3lukuyb4ccy16gl16p2z94ckd)
