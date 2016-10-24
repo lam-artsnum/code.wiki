@@ -6,14 +6,21 @@ Concevoir sur papier quadrillé un motif noir et blanc uniquement. Décrire la l
 
 
 ```python
-data = []
+#! /usr/bin/env python
+# -*- coding: utf-8 -*-
 
-for i in range(128 * 128):
-    data.append(i % 256)
 
-out = bytes(data)
-file = open("out2.data", "wb")
-file.write(out)
+data = []    # la liste dans laquelle nous allons stocker les valeurs
+width = 128  # la largeur de notre image, en pixels
+height = 128 # la hauteur de notre image, en pixels
+
+# On boucle en largeur et en hauteur
+for i in range(width * height):
+    data.append(i % 256)  # La valeur du pixel au modulo du numéro de pixel
+
+out = bytes(bytearray(data))  # On transforme les nombres entiers en leur représentation binaire
+file = open("out.data", "wb")  # On ouvre un fichier en écriture (mode binaire)
+file.write(out)  # On écrit le tout dans le fichier
 ```
 
 Lorsque vous êtes satisfait (ou blasé), on passe à la couleur.
