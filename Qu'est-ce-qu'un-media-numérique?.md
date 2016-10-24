@@ -1,3 +1,5 @@
+![Sketchpad, Ivan Sutherland, 1963](https://s-media-cache-ak0.pinimg.com/564x/0d/1f/ba/0d1fba86ee4d9457eb666705cb8b06e0.jpg)
+
 Qu'est ce qu'un media numérique? Nous allons ici tenter de répondre à cette question en s'appuyant sur le texte [Inside Photoshop](http://reader.lgru.net/texts/inside-photoshop/) de Lev Manovitch.
 
 * Dans un média analogique le support et le contenu sont inséparables.
