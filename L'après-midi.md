@@ -1,4 +1,4 @@
-Mises en pratique et ateliers
+Mises en pratique et ateliers. [Différents exemples de code sont disponibles ici](https://github.com/lam-artsnum/code).
 
 ## Images bitmap et tableaux
 
