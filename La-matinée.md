@@ -1,4 +1,5 @@
-![](https://twenty2.net/wordpress/wp-content/uploads/2012/08/8_22_12_sol_sign.jpg)
+![](http://nicolasbieva.be/wp-content/uploads/2016/10/svg.png)   
+[SVG](https://fr.wikipedia.org/wiki/Scalable_Vector_Graphics)
 ##Le code
 + Qu'entend-t-on par 'code' ?
 + En quoi cela vous concerne-t-il? 
@@ -60,6 +61,8 @@ void draw() {
 + Q
 + [References](https://processing.org/reference/), [[ressources]] et documentation. [Floss](https://www.flossmanualsfr.net/)
 + Mise en place (téléchargement, interface, référence, ressources...).[Processing 3.0](https://github.com/processing/processing/wiki/Changes-in-3.0) .  
+
+![](https://twenty2.net/wordpress/wp-content/uploads/2012/08/8_22_12_sol_sign.jpg)
 
 ###Notions de base
 + Structure et lecture d'un programme
