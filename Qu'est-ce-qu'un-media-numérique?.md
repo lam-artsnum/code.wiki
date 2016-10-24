@@ -13,3 +13,8 @@ Qu'est ce qu'un media numérique? Nous allons ici tenter de répondre à cette q
 * La conséquence est qu'à travers le numérique, il est possible:
     * d'augmenter et d'hybrider les médias traditionnels
     * de les manipuler en utilisant des processus issus de différents champs (exemple: traiter des images à l'aide de filtres comme du son)
+
+
+> Although digital computers were originally designed to do arithmetic computation, the ability to simulate the details of any descriptive model means that the computer, viewed as a medium itself, can be all other media if the embedding and viewing methods are sufficiently well provided
+>
+> Alan Kay et Adele Goldberg, Personal Dynamic Media in The New Media Reader
