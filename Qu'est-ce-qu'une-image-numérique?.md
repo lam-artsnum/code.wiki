@@ -20,6 +20,8 @@ une image de 100px de haut de de 100px de large comporte 100 * 100 pixels, soit 
 * 1 bits
 * 8 bits
 
+(À propos de [Lena](http://geekfeminism.wikia.com/wiki/Lena_S%C3%B6derberg%27s_photograph))
+
 ## Comment représente t-on les couleurs?
 
 * Binaire
