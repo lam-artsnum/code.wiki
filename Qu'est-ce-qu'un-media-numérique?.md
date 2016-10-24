@@ -6,7 +6,7 @@ Qu'est ce qu'un media numérique? Nous allons ici tenter de répondre à cette q
 * Dans un média numérique, on distingue les données de leur représentation (visuelle, sonore ou autre)
 * Les données n'ont pas de représentation fixe. Elles sont stockées numériquement, sous forme [[Système binaire|binaire]].
 * Si les données n'ont pas de représentation fixe, les formats de fichiers les organisent généralement pour un usage précis.
-    * exemple d'un fichier texte: avec un éditeur [[binaire]], un éditeur de texte et en forçant un mauvais encodage
+    * exemple d'un fichier texte: avec un éditeur [[Système binaire|binaire]], un éditeur de texte et en forçant un mauvais encodage
     * exemple d'un fichier image
     * exemple de la lecture d'un fichier image dans un logiciel de son
 * En résumé, un média numérique est la conjonction "Data-type + software"
