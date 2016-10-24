@@ -17,3 +17,8 @@ file.write(out)
 ```
 
 Lorsque vous êtes satisfait (ou blasé), on passe à la couleur.
+
+
+## À voir aussi
+
+* [Raw image](https://pzwiki.wdka.nl/mediadesign/Raw_image)
