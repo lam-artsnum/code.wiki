@@ -126,6 +126,43 @@ Pensez-vous que le code puisse concerner votre atelier?
 Pensez-vous que le code puisse concerner votre travail personnel?
 Pensez-vous que ce workshop pourrait augmenter les possibilités de votre travail d’atelier?
 
+Liste des travaux envisagés:
++ Créer un Hommage au carré d’Albers (ou autre à partir de l’univers et des principes du Bauhaus) ou Anni Albers. Forme et couleur.
++ Créer un damier, un motif répétitif + Variantes
++ Pavages de Truchet
++ Mot-clé: SlitScan, puis faire quelque chose avec ça.
++ Essayer P5js
+
+
+
+* ControlP5 Background LIBRAIRIES EXEMPLES
+* Créer différents modules (fonctions). (Carrés ou rectangles avec un motif particulier) Et créer un document où ils jouent tous un rôle.
+* Autour du travail d’Anni Albers
+* Créer un vocabulaire, comme ici: https://www.google.be/imgres?imgurl=http%3A%2F%2Fwww.heikejung.de%2FHardwarestorecollage%2FImages02%2FHardware-Store-Collage-%25E2%2580%2593-Bauhaus-Doormats2.gif&imgrefurl=http%3A%2F%2Fwww.heikejung.de%2Fhardwarestorecollage.html&docid=hn0ok_A1lJfLTM&tbnid=y8z9azZPrKKtSM%3A&vet=1&w=600&h=400&bih=780&biw=1337&q=bauhaus%20textiles&ved=0ahUKEwjI78zmro3SAhVIrRQKHVZeBcI42AQQMwgyKDAwMA&iact=mrc&uact=8#h=400&imgrc=y8z9azZPrKKtSM:&vet=1&w=600
+* Créer un damier, un motif répétitif
+* Pavages de Truchet
+* Bahaus textiles: https://www.google.be/search?q=bauhaus+textiles&espv=2&biw=1784&bih=1320&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwiQroqMoMzQAhWL0hoKHQkQAPEQsAQIHQ
+* Choisir un des RecodeProject
+* modifier les couleurs en fonction de la position de la souris sur un écran
+* Transparence
+* Créer un damier
+* Créer un motif, et répétez-le. (fonctions)
+* Créer une série d'images uniquement avec des lignes, et en noir et blanc.
+* Travailler à partir d'Albers (Couleur)
+* Texte et itération (Oblique strategies?) //+ Créer un jeu simple. L'écrire d'abord sur papier. (par groupes?)
+* Intégrer un élément de la référence P5js ou Processing dans son sketch. Expliquer.
+* KeyBoardFunctions
+* Lights > mixture
+* Shape > GetChild
+* loadDisplaySVG
+* Structure > Functions
+* Exporter un PDF
+* Enregistrer une série d'images (les nommer selon une séquence particulière)
+* Recréer image numéro 2: http://socks-studio.com/2014/04/17/the-shape-of-poetry-carl-andres-typed-works/ Ou une autre variation à partir du travail de Carl Andre
+* Créer un dégradé avec du code
+* Ouvrir l'horlge, dans les exemples Processing, et la modifier.
+* Modifier les valeurs RGB (ou autres) d'une image
+* Créer un slitscan
 
 
 
