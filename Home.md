@@ -10,6 +10,7 @@ Jasper Johns’ Gray Numbers (1957)
 EXERCICES pour les PO
 HELLO Procesing
 
+> https://fr.pinterest.com/nicobiev/drawing-with-code/
 
 FISHLI + WEISS
 
