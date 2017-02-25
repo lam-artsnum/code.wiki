@@ -25,6 +25,5 @@ Attention: cette dernière façon de faire ne fonctionnera que si la condition p
 L'export en PDF nécessite une opération supplémentaire, à savoir l'importation d'une librairie dans votre sketch.
 Le PDF étant un format vectoriel, il aura l'avantage de pouvoir être exploité et retravaillé directement dans un logiciel de dessin vectoriel tels Illustrator ou Inkscape.
 
-##Importer la librairie
-
-##Commencer et stopper l'enregistrement du fichier.
+Les différentes façons d'enregistrer vos images sont détaillées, très clairement ici:
+https://processing.org:8443/reference/libraries/pdf/index.html
