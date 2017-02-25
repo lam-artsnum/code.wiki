@@ -6,6 +6,7 @@
     * [[Formes simples]]
     * [[Damier]]
     * [[Variations]]
+    * [[Vasarely]]
     * [[Typographie]]
     * [[Plus loin...]]
 * [[Ressources]]
