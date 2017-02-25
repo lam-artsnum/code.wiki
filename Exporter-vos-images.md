@@ -18,4 +18,6 @@ Vosu pouvez également conditionner l'export d'une image, à une pression sur la
 save("diagonal.tif");
 }`
 
+Attention: cette dernière façon de faire ne fonctionnera que si la condition peut être vérifiée et qu'une boucle est donc active..
+
 #Au format PDF (vectoriel)
