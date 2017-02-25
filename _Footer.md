@@ -1,0 +1,1 @@
+Tous les contenus et images présents sur ce wiki le sont uniquement dans un but pédagogique.
