@@ -1,3 +1,4 @@
+![Stockholm Media Lab](http://www.stockholmdesignlab.se/wp-content/uploads/Animated-flags.gif)
 ##Objectif(s)
 + Comprendre le système de coordonnées dans processing, et les commandes de base d'exécution d'un programme.
 + Appliquer des couleurs de contours et remplissage.
