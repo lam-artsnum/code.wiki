@@ -6,6 +6,7 @@
     * [[Formes simples]]
     * [[Damier]]
     * [[Variations]]
+    * [[Typographie]]
     * [[Plus loin...]]
 * [[Ressources]]
 * [[Bonus]]
