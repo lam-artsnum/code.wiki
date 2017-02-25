@@ -3,7 +3,6 @@ A. Warhol, Do It Yourself Sailboats
 (Paint by numbers)
 
 #Code / Workshop B1
-Le workshop est organisé sur une journée et vise à vous familiariser avec les principes de base de la programmation, ainsi qu'à interroger la nature de l'image numérique.
 
 > "Drawing is a verb"   
 > [Richard Serra](http://www.moma.org/explore/inside_out/2011/10/20/to-collect)
