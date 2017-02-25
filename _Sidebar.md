@@ -5,7 +5,7 @@
 * [[Exporter vos images]]
 * [[Ce qu'il faut nous remettre]]
 * [[Exercices]]
-    * [[Une première forme]]
+    * [[Formes simples]]
     * [[Livro do tempo]]
     * [[Damier]]
     * [[Variations]]
