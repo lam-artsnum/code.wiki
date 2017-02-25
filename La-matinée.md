@@ -87,44 +87,16 @@ void draw() {
 ###Couleur
 + Couleurs (rgba, stroke, fill, srokeWeight, smooth)
 + Random
-
-[[Ex. Formes simples]]
+Exercice: [[Formes simples]]
 
 ![](http://md1.libe.com/photo/662299-card31.jpg?modified_at=1405084608&width=750)
 
-###Variables, condition, opérateurs logiques
+###Variables, conditions, opérateurs logiques (Introduction)
 + Les variables (déclaration, assignation, variables natives, PImage..)
 + Les conditions
 + Les opérateurs logiques
 + keyPressed, [Save](https://processing.org/reference/save_.html) (save("nomPrenom-option.png");)
 
-`Ex. Damier`
+Exercice: [[Damier]]
 `Ex. Création d'images`
-  
 
-
-###Boucles
-+ Les boucles (for, while..)
-+ Interactivité
-
-+ Exporter à la volée (png, PDF..)
-+ Les méthodes
-
-###Les librairies.  
-
-###Retour sur Morellet et Baldessari
-
-`Ex.5 - Retour sur Morellet et Baldessari`
-
-###Pour aller plus loin
-+ Processing, le code comme outil de création
-+ Learning Processing
-+ Design génératif
-+ Le web
-
-###Images
-+ Les images
-
-###Les tableaux
-
-###P5js
