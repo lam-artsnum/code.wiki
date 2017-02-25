@@ -4,9 +4,13 @@
 + Appliquer des couleurs de contours et remplissage.
 + Savoir exporter son image au format PNG
 
-##Part 1
+##Niveau 1
 Au centre d'un canevas de 800x600px, créez une ou plusieurs formes simples, colorées, avec contour ou non.
 Exportez cette image au format PNG.
+
+##Niveau 2
+Créez un programme qui génère à chaque boucle une forme aléatoire (à laide de la fonction [random()](https://processing.org/reference/random_.html) ). 
+Chaque forme doit être sauvée au format PNG.
 
 ##Notions mises en oeuvre
 + noLoop() ou tout sans le Setup
