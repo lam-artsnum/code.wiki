@@ -2,7 +2,8 @@
 [Aurélie Nemours](https://www.google.be/search?q=aur%C3%A9lie%20nemours&tbm=isch&tbs=rimg%3ACb-80AQDLBKvIjhYmeFH1CHasMhogVyD2QoicaynEl_1hcYpcrfGcdSCvblt1zmANkG0t3yCd1g0PjT3qIzSJoBwrCyoSCViZ4UfUIdqwEaI3m5k_11sU7KhIJyGiBXIPZCiIRPzjwBT5WvhkqEglxrKcSX-FxihGup-CpwVOaWSoSCVyt8Zx1IK9uEWiu8lx6x9qDKhIJW3XOYA2QbS0Rx5wb4o-yfqoqEgnfIJ3WDQ-NPRERXU90OZq3ESoSCeojNImgHCsLEbrClHF_1_1FGL&tbo=u&bih=803&biw=1295&ved=0ahUKEwjG89n97fDPAhUD1xoKHUjFBacQ9C8ICQ&dpr=1#imgrc=_)
 
 ##Part 1
-A partir de ce que nous avons vu, créez un damier. Vous devrez pour ce faire vérifier l'état de telle ou telle variable avec des conditions.
+A partir de ce que nous avons vu, créez un damier de 800x800px. 
+Vous devrez pour ce faire utiliser variables et conditions.
 
 ##Part 2
 Une fois la logique déterminée, poussez le travail plus loin. Comment pourriez-vous faire évoluer/animer/modifier ce damier?
