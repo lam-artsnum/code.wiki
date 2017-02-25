@@ -28,3 +28,5 @@ Exportez cette image au format PNG.
 + save()
 
 ##Références
++ [Stockholm Media Lab, 53rd Venice Biennale](http://www.stockholmdesignlab.se/venice-biennale/)
++ [Lygia Pape, Livro do tempo](https://s-media-cache-ak0.pinimg.com/originals/d6/10/86/d610860dd92f473c5bc702959bc386f8.jpg)
