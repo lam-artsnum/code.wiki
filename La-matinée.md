@@ -1,6 +1,6 @@
 ![](http://nicolasbieva.be/wp-content/uploads/2016/10/svg.png)   
 [SVG](https://fr.wikipedia.org/wiki/Scalable_Vector_Graphics)
-##Le code
+#Le code
 + Les objectifs du workshop
 + le déroulement de la journée
 + Qu'entend-t-on par 'code' ?
@@ -11,10 +11,11 @@
 + Les outils, éditeurs etc.
 + Les ressources (Référence Processing, Floss Manuals, Daniel Shiffman..)
 
+
 ![](http://investigacion.itacabcn.com/img/maeda.jpg)   
 Design by numbers  
   
-##Processing    
+#Processing    
 
 ###Introduction 
 + Processing et P5js, une filiation.. ([Processing](https://en.wikipedia.org/wiki/Processing_(programming_language)), [P5js](https://p5js.org/reference/), [Arduino (Genuino)](https://blog.arduino.cc/wp-content/uploads/2016/03/after.png)..) [Paul Rand](https://en.wikipedia.org/wiki/Paul_Rand) / [Ikko Tanaka](https://www.google.be/search?q=ikko+tanaka&espv=2&biw=2550&bih=1320&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjLuY-t1srPAhWJrxoKHdyPAagQ_AUIBigB) > John Maeda (Design by numbers) > Ben Fry & Casey Reas (Processing) > Lauren McCarthy (P5js)
