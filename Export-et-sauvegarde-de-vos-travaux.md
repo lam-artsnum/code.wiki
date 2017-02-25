@@ -15,8 +15,10 @@ Il existe différentes façon d'exporter une image. La fonction "save" est la pl
 Vosu pouvez également conditionner l'export d'une image, à une pression sur la barre d'espace par exemple. Ceci peut vous permettre de ne pas multiplier les fichiers inutiles. 
 
 `if (keyPressed) {
-save("diagonal.tif");
+save("diagonal.png");
 }`
+
+https://processing.org/reference/keyPressed.html
 
 Attention: cette dernière façon de faire ne fonctionnera que si la condition peut être vérifiée et qu'une boucle est donc active..
 
