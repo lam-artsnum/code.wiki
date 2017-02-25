@@ -20,7 +20,7 @@ Chaque forme doit être sauvée au format PNG.
 + Export PNG
 + (Eventuellement transformations)
 
-##Fonctions principales ([la référence](https://processing.org:8443/reference/))
+##Fonctions principales ([Référence](https://processing.org:8443/reference/))
 + size()
 + noLoop()
 + rect() + autres formes primitives (triangle()..)
