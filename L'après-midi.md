@@ -1,5 +1,5 @@
 + Interactivité
-
++ Le texte
 + Exporter à la volée (png, PDF..)
 + Les méthodes
 
