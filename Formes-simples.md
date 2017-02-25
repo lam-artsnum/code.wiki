@@ -5,7 +5,7 @@
 + Savoir exporter son image au format PNG
 
 ##Part 1
-Au centre d'un canevas de 800x800px, créez une simple forme, colorée, avec contour ou non.
+Au centre d'un canevas de 800x600px, créez une ou plusieurs formes simples, colorées, avec contour ou non.
 Exportez cette image au format PNG.
 
 ##Notions mises en oeuvre
@@ -16,7 +16,7 @@ Exportez cette image au format PNG.
 + Export PNG
 + (Eventuellement transformations)
 
-Fonctions principales
+##Fonctions principales
 + size()
 + noLoop()
 + rect() + autres formes primitives (triangle()..)
