@@ -1,1 +1,1 @@
-+ Créez un texte dont la taille varie en directe en fonction du niveau de votre voix
++ Créez un texte dont la taille varie en fonction du niveau de votre voix
