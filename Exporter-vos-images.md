@@ -8,6 +8,14 @@ Lorsque vous créez et sauvez un sketch Processing, Processing vous crée un dos
 
 #En PNG (bitmap)
 
-Il existe différentes
+Il existe différentes façon d'exporter une image. La fonction "save" est la plus simple à mettre en oeuvre. Veillez cependant à la placer au bon endroit dans votre sketch. Ce que vous dessinez après la commande ne sera pas exporté.
+
+`save("diagonal.tif");`
+
+Vosu pouvez également conditionner l'export d'une image, à une pression sur la barre d'espace par exemple. Ceci peut vous permettre de ne pas multiplier les fichiers inutiles. 
+
+`if (keyPressed) {
+save("diagonal.tif");
+}`
 
 #Au format PDF (vectoriel)
