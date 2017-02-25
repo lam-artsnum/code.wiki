@@ -21,3 +21,6 @@ save("diagonal.tif");
 Attention: cette dernière façon de faire ne fonctionnera que si la condition peut être vérifiée et qu'une boucle est donc active..
 
 #Au format PDF (vectoriel)
+
+L'export en PDF nécessite une opération supplémentaire, à savoir l'importation d'une librairie dans votre sketch.
+Le PDF étant un format vectoriel, il aura l'avantage de pouvoir être exploité et retravaillé directement dans un logiciel de dessin vectoriel tels Illustrator ou Inkscape.
