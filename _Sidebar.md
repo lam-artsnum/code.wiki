@@ -4,7 +4,6 @@
 * [[Export et sauvegarde de vos travaux]]
 * [[Exercices]]
     * [[Formes simples]]
-    * [[Livro do tempo]]
     * [[Damier]]
     * [[Variations]]
     * [[Plus loin...]]
