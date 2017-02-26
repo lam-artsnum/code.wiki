@@ -5,7 +5,6 @@
 * [[Exercices et remises]]
     * [[Formes simples]]
     * [[Damier]]
-    * [[Variations]]
     * [[Vasarely]]
     * [[Typographie]]
     * [[Bonus]]
