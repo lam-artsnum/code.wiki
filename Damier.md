@@ -12,7 +12,9 @@ Conservez, pour chacune le code de votre sketch de façon à pouvoir y revenir s
 Utilisez la référence Processing (et le web)
 
 ##Part 3
-Dans votre premier damier, un carré est ajouté à chaque boucle draw(). Comment pourriez-vous vous y prendre pour que le damier apparaisse en une seule fois.
+Dans votre premier damier, un carré est ajouté à chaque boucle draw(). Comment pourriez-vous vous y prendre pour que le damier apparaisse en une seule fois.   
+
+[Les répétitions(boucles)](https://fr.flossmanuals.net/processing/les-repetitions/)
 
 ##Caractéristiques techniques
 - Format de 800x800px
