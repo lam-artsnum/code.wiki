@@ -14,7 +14,7 @@
 + Pour capturer/travailler/interagir avec [du son](https://processing.org/reference/libraries/sound/index.html)
 + Pour capturer/travailler/interagir avec [de la video](https://processing.org/reference/libraries/video/index.html)
 + Pour [créer une interface et contrôler vos sketches en temps réel](http://www.sojamo.de/libraries/controlP5/)
-+ Pour analyser/créer/manipuler du texte, la championne de la littérature computationelle, [RiTa](https://rednoise.org/rita/)
++ Pour analyser/créer/manipuler du texte, la championne de la littérature computationnelle, [RiTa](https://rednoise.org/rita/)
 + Pour la [typographie](http://code.andreaskoller.com/libraries/fontastic/)
 + Pour.... [tout le reste](https://processing.org/reference/libraries/#gui)
 + Et bien d'autres encore..
