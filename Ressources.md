@@ -25,7 +25,8 @@
 + Floss
 + [Learning Processing](http://learningprocessing.com/)
 + Processing reference
-+ P5js reference
++ https://www.youtube.com/user/shiffman
++ [P5js reference](https://p5js.org/reference/)
 + https://fr.flossmanuals.net/processing/introduction/
 + https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 + [Binary numbers](https://youtu.be/l1SjnIuYPGg?list=PLG8vJUg0ALmssb3E-Yekn314MyeVCX2-7)
@@ -38,7 +39,6 @@
 
 #Liens
 + [Arduino] (http://www.arduino.org/) + [TED](https://www.youtube.com/watch?v=UoBUXOOdLXY)
-+ https://www.youtube.com/user/shiffman
 + http://playingwithpixels.gildasp.fr/
 + https://vimeo.com/7878518
 + http://beta.nodebox.net/
@@ -49,6 +49,7 @@
 #Autres liens
 + [Couleurs du web](https://fr.wikipedia.org/wiki/Couleur_du_Web) et [Gestion des couleurs](http://www.guide-gestion-des-couleurs.com/introduction-gestion-des-couleurs.html)
 + [Le métier Jacquard](https://fr.wikipedia.org/wiki/M%C3%A9tier_Jacquard) + [ceci](https://www.youtube.com/watch?v=eE5wxtaIcEY)
++ [Playing with pixels](http://playingwithpixels.gildasp.fr/)
 
 #Showcase
 + http://www.aether.hu/pgl/paris300.html
