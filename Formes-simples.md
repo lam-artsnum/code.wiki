@@ -5,8 +5,8 @@
 + Savoir exporter son image au format PNG
 
 ##Niveau 1
-Au centre d'un canevas de 800x600px, créez une ou plusieurs formes simples, colorées, avec contour ou non.
-Exportez cette image au format PNG.
+Au centre d'un canevas de 800x500px, créez une ou plusieurs formes simples, colorées, avec contour ou non.
+Exportez cette image au format PNG. Commencez par un dessin sur papier. Listez les instructions que vous allez devoir communiquer à la machine avant de commencer à coder.
 
 ##Niveau 2
 Créez un programme qui génère à chaque boucle une forme aléatoire (à laide de la fonction [random()](https://processing.org/reference/random_.html) ). 
