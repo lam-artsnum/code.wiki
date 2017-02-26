@@ -2,7 +2,7 @@
 * [[La matinée]]
 * [[L'après-midi]]
 * [[Export et sauvegarde de vos travaux]]
-* [[Exercices]]
+* [[Exercices et remises]]
     * [[Formes simples]]
     * [[Damier]]
     * [[Variations]]
