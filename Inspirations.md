@@ -147,3 +147,7 @@ Combinaisons, permutations, additions
 ![](http://www.makery.info/wp-content/uploads/2014/10/1-IMG_9599.jpg)
 
 ![](http://v2.nl/events/julien-maire-man-at-work/leadImage_large)
+
+## Olivier van Herpt
+
+![](http://talent.stimuleringsfonds.nl/2016/site/assets/files/1119/olivier3.jpg)
