@@ -1,5 +1,8 @@
 ![](http://nicolasbieva.be/wp-content/uploads/2016/10/svg.png)   
 [SVG](https://fr.wikipedia.org/wiki/Scalable_Vector_Graphics)
+
+> Comme dans n'importe quel dessin, l'ordre des opérations est important pour déterminer le rendu final. Ce principe s'applique même en dehors de Processing: « S'habiller, sortir, aller au travail » ne donnera pas le même résultat que « sortir, aller au travail, s'habiller ». (Floss Manuals, Processing)
+
 #Le code?
 + Les objectifs du workshop
 + le déroulement de la journée
@@ -81,8 +84,6 @@ void draw() {
 + Structure et lecture d'un programme
 + La console (print, println)
 + Les commentaires et la syntaxe 
-
-> Comme dans n'importe quel dessin, l'ordre des opérations est important pour déterminer le rendu final. Ce principe s'applique même en dehors du logiciel Processing : « s'habiller, sortir, aller au travail » ne donnera pas le même résultat que « sortir, aller au travail, s'habiller ».
 
 ###Formes simples   
 + Le système de coordonnées
