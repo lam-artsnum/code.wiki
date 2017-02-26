@@ -98,6 +98,8 @@ void draw() {
 + Random
 Exercice: [[Formes simples]]
 
+> Exercice 1 + Exports et dossiers
+
 ![](http://md1.libe.com/photo/662299-card31.jpg?modified_at=1405084608&width=750)
 
 ###Variables, conditions, opérateurs logiques (Introduction)
