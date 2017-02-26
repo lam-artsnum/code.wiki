@@ -47,7 +47,7 @@
 + http://recodeproject.com/
 
 #Autres liens
-+ [Gestion des couleurs](http://www.guide-gestion-des-couleurs.com/introduction-gestion-des-couleurs.html)
++ [Couleurs du web](https://fr.wikipedia.org/wiki/Couleur_du_Web) et [Gestion des couleurs](http://www.guide-gestion-des-couleurs.com/introduction-gestion-des-couleurs.html)
 + [Le métier Jacquard](https://fr.wikipedia.org/wiki/M%C3%A9tier_Jacquard) + [ceci](https://www.youtube.com/watch?v=eE5wxtaIcEY)
 
 #Showcase
