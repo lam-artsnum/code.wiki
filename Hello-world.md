@@ -1,3 +1,11 @@
+Différents langages co-existent. Certains sont généralistes, d'autres sont spécialisés. Ce sont des interlocuteurs: ils proposent différentes manières de voir et différentes approches. Ci-dessous, un exemple avec le logiciel Literal draw qui présente 3 vues sur un même objet (approche séquentielle, arbre, et rendu vectoriel).
+
+!()[http://osp.kitchen/visual/osp.tools.literaldraw/2c855f6caa4a9fce8cd1aeeaa0d7df6c10216d87/width..1000/pierre-barick_fogue-kake.png]
+
+
+***
+
+
 <a href="http://creativecommons.org/licenses/by-sa/3.0/deed.fr">Contenu soumis à la licence CC-BY-SA</a>. Source : Article <em><a href="http://fr.wikipedia.org/wiki/Liste_de_programmes_Hello_world">Liste de programmes Hello world</a></em> de <a href="http://fr.wikipedia.org/">Wikipédia en français</a> (<a href="http://fr.wikipedia.org/w/index.php?title=Liste_de_programmes_Hello_world&action=history">auteurs</a>
 
 Pour une liste plus complète, voir l'article [Hello World sur Wikipédia](https://fr.wikipedia.org/wiki/Liste_de_programmes_Hello_world).
