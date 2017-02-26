@@ -82,6 +82,8 @@ void draw() {
 + La console (print, println)
 + Les commentaires et la syntaxe 
 
+> Comme dans n'importe quel dessin, l'ordre des opérations est important pour déterminer le rendu final. Ce principe s'applique même en dehors du logiciel Processing : « s'habiller, sortir, aller au travail » ne donnera pas le même résultat que « sortir, aller au travail, s'habiller ».
+
 ###Formes simples   
 + Le système de coordonnées
 + Formes simples et premières variables (line, rect, ellipse..) + [Shapes](https://processing.org/reference/beginShape_.html)
