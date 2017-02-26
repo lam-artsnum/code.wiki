@@ -105,3 +105,31 @@ Combinaisons, permutations, additions
 ![](http://www.artwiki.fr/files/OnKawara/onkawaratwitter_20141205151450_20150125161413.jpg)   
 ####Rafael Rozendaal    
 ![](http://nicolasbieva.be/wp-content/uploads/2016/10/rrfood.png)
+
+## Références
+
+### [http://research.lafkon.net/projects/777/](Lafkon)
+
+![](http://research.lafkon.net/content/2.projects/3.lac2008/100.plakatlac2008_A3_48.gif)
+
+![](http://research.lafkon.net/content/2.projects/7.777/69.chmod+x_nl--051.gif)
+
+## [Louis Eveillard, couvertures génératives](https://louiseveillard.com/projets/couvertures-generatives)
+
+![](https://louiseveillard.com/thumbs/projets/couvertures-generatives/couvertures_generatives-cover-1600x1167.jpg)
+
+## [Le Tricodeur](https://louiseveillard.com/projets/le-tricodeur)
+
+![](https://louiseveillard.com/thumbs/projets/le-tricodeur/tricodeur-residence-large-1-1600x1067.jpg)
+
+## [Stipplegem](http://www.evilmadscientist.com/2012/stipplegen2/)
+
+![](http://farm8.staticflickr.com/7099/7183000785_a2ec65179e.jpg)
+
+## [Texturing](http://ivan-murit.fr/43.htm)
+
+![](http://ivan-murit.fr/img/431.gif)
+
+## [Atelier cartographique](https://www.atelier-cartographique.be/index.html)
+
+![](https://www.atelier-cartographique.be/images/mons-1600.jpeg)
