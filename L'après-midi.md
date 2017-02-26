@@ -1,6 +1,7 @@
-[[images/car-trip.jpg]]
-Jacques-Henri Lartigue    
-Car Trip, Papa at 80 Kilometers an Hour (1913)
+#Intro
++ [Time Remap](https://vimeo.com/7878518)
++ [An Informal Catalogue of Slit-Scan Video Artworks and Research](http://www.flong.com/texts/lists/slit_scan/)
++ Rappel sur les librairies
 
 ```Processing
 import processing.video.*;
@@ -20,10 +21,10 @@ import processing.video.*;
   }
 ```
 
-#Intro
-+ [Time Remap](https://vimeo.com/7878518)
-+ [An Informal Catalogue of Slit-Scan Video Artworks and Research](http://www.flong.com/texts/lists/slit_scan/)
-+ Rappel sur les librairies
+[[images/car-trip.jpg]]
+Jacques-Henri Lartigue    
+Car Trip, Papa at 80 Kilometers an Hour (1913)
+
 
 ###Boucles
 + Les boucles (for, while..), à partir du damier
