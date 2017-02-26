@@ -19,4 +19,4 @@ Manipulation et la génération de textes, traitement de vidéos en temps réel,
   
 Notre souhait est que cette journée puisse être, pour tous, une porte ouverte vers de **nouvelles possibilités**, et puisse enrichir votre travail et votre démarche personnelle, vous amenant à une **plus grande autonomie**, à la fois technique et artistique.
 
-Il est important de noter que **ce workshop s'adresse à tous** les étudiants de B1, quelque soit leur option et leur niveau de connaissance en la matière. Il a été conçu comme tel.
+Il est important de noter que **ce workshop s'adresse à tous** les étudiants de B1, quelque soit leur option, ou leur niveau de connaissance en la matière. Il a été conçu comme tel.
