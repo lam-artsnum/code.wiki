@@ -1,6 +1,10 @@
 Vous trouverez également ci-dessous quelques références qui pourraient servir de base pour vos exercices.
 Il y a bien évidemment bien d'autres artistes ou designers qui pourraient convenir. Vous trouverez bien évidemment votre inspiration en faisant l'une ou l'autre recherche sur le web.
 
+![Peter Schmidt, Untitled Grayscale](http://1.bp.blogspot.com/_40xg9ErVG48/S9GD3P1lAHI/AAAAAAAABBA/JeiTHkD83AQ/s1600/DSCN3831.jpg)
+
+http://1.bp.blogspot.com/_40xg9ErVG48/S9GD3P1lAHI/AAAAAAAABBA/JeiTHkD83AQ/s1600/DSCN3831.jpg
+
 https://github.com/lam-artsnum/code/wiki/images/drawing-with-code.jpg
 
 [[images/drawing-with-code.jpg]]
