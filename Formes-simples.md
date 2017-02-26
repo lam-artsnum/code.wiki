@@ -10,7 +10,7 @@ Exportez cette image au format PNG. Commencez par un dessin sur papier. Listez l
 
 ##Niveau 2
 Créez un programme qui génère à chaque boucle une forme ou un drapeau aléatoire (à laide de la fonction [random()](https://processing.org/reference/random_.html) ). 
-Chaque item doit être sauvé au format PNG.
+Chaque item doit être sauvé au format PNG. Veille à générer des noms de fichiers différents à chaque boucle. Dans le cas contraire, Processing écrasera systématiquement vos anciens fichiers avec le dernier.
 
 ##Notions mises en oeuvre
 + noLoop() ou tout sans le Setup
