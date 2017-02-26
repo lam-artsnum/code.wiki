@@ -46,6 +46,8 @@
 + https://fr.wikipedia.org/wiki/Logiciel_libre
 + http://www.rtqe.net/ObliqueStrategies/
 + http://recodeproject.com/
++ [An Informal Catalogue of Slit-Scan Video Artworks and Research](http://www.flong.com/texts/lists/slit_scan/)
++ Rappel sur les librairies
 
 #Autres liens
 + [Couleurs du web](https://fr.wikipedia.org/wiki/Couleur_du_Web) et [Gestion des couleurs](http://www.guide-gestion-des-couleurs.com/introduction-gestion-des-couleurs.html)
