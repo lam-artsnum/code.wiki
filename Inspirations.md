@@ -133,3 +133,9 @@ Combinaisons, permutations, additions
 ## [Atelier cartographique](https://www.atelier-cartographique.be/index.html)
 
 ![](https://www.atelier-cartographique.be/images/mons-1600.jpeg)
+
+## À compléter
+
++ Claire Williams
++ Lust video
++ ...
