@@ -1,4 +1,4 @@
-Dans le cas où vous voudriez aller plus loin, vous trouverez ci-dessous quelques propositions..
+Dans le cas où vous voudriez aller plus loin, vous trouverez ci-dessous quelques propositions. 
 
 + Créez un texte dont la taille varie en fonction du niveau de votre voix
 + Recréez votre [Atlas à l'usage des artistes et des militaires](https://www.google.be/search?q=atlas+broodthaers&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjO05OZtK3SAhVHbhQKHZUwDEoQsAQIGw&biw=2597&bih=1276)
