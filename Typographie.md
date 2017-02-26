@@ -13,4 +13,6 @@ void setup() {
 
 ```
 
+Voir exercice dans les [[Bonus]]
+
 Notez que vous positionnez votre bloc de texte comme vous le faites avec un rectangle (par défaut le coin supérieur gauche)
