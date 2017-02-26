@@ -134,8 +134,14 @@ Combinaisons, permutations, additions
 
 ![](https://www.atelier-cartographique.be/images/mons-1600.jpeg)
 
-## À compléter
+## [Claire Williams](http://www.xxx-clairewilliams-xxx.com/)
 
-+ Claire Williams
-+ Lust video
-+ ...
+![](http://www.xxx-clairewilliams-xxx.com/wp-content/uploads/2015/11/mozaic_glitch.jpeg)
+
+## Lust, [Lost and Found]()
+
+![](https://lust.nl/media/image/large/LostFound_m.jpg)
+
+## Julien Maire
+
+![](http://www.makery.info/wp-content/uploads/2014/10/1-IMG_9599.jpg)
