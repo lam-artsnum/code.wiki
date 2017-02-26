@@ -27,7 +27,7 @@ Car Trip, Papa at 80 Kilometers an Hour (1913)
 
 
 ###Boucles
-+ Les boucles (for, while..), à partir du damier
++ [Les boucles](https://fr.flossmanuals.net/processing/les-repetitions/) (for, while..), à partir du damier
 + Interactivité (mouseX, mouseY, mousePressed, keyboard functions, sound, video..)
 + Le texte
 + Les images
