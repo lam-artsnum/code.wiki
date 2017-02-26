@@ -1,6 +1,6 @@
 Différents langages co-existent. Certains sont généralistes, d'autres sont spécialisés. Ce sont des interlocuteurs: ils proposent différentes manières de voir et différentes approches. Ci-dessous, un exemple avec le logiciel Literal draw qui présente 3 vues sur un même objet (approche séquentielle, arbre, et rendu vectoriel).
 
-!()[http://osp.kitchen/visual/osp.tools.literaldraw/2c855f6caa4a9fce8cd1aeeaa0d7df6c10216d87/width..1000/pierre-barick_fogue-kake.png]
+![](http://osp.kitchen/visual/osp.tools.literaldraw/2c855f6caa4a9fce8cd1aeeaa0d7df6c10216d87/width..1000/pierre-barick_fogue-kake.png)
 
 
 ***
