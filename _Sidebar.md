@@ -10,5 +10,5 @@
     * [[Typographie]]
     * [[Bonus]]
 * [[Ressources]]
-* [[Connections...]]
+* [[Inspirations]]
 * [[Pour Alex]]
