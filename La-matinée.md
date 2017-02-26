@@ -1,6 +1,6 @@
 ![](http://nicolasbieva.be/wp-content/uploads/2016/10/svg.png)   
 [SVG](https://fr.wikipedia.org/wiki/Scalable_Vector_Graphics)
-#Le code
+#Le code?
 + Les objectifs du workshop
 + le déroulement de la journée
 + Qu'entend-t-on par 'code' ?
@@ -19,9 +19,10 @@
 ***
 
 
-![](http://investigacion.itacabcn.com/img/maeda.jpg)   
-Design by numbers  
+![](http://investigacion.itacabcn.com/img/maeda.jpg)     
+Design by numbers    
   
+
 #Processing    
 
 ###Introduction 
