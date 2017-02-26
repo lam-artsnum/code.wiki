@@ -1,6 +1,14 @@
+Vous trouverez également ci-dessous quelques références qui pourraient servir de base pour vos exercices.
+Il y a bien évidemment bien d'autres artistes ou designers qui pourraient convenir. Vous trouverez bien évidemment votre inspiration en faisant l'une ou l'autre recherche sur le web.
+
+https://github.com/lam-artsnum/code/wiki/images/drawing-with-code.jpg
+
+[[images/drawing-with-code.jpg]]
+
+https://fr.pinterest.com/nicobiev/drawing-with-code/
+
 ![](https://textarthistory.files.wordpress.com/2015/11/darboven.png)  
 [Hanne Darboven](http://www.hanne-darboven.org/index3322.html?lang=en)    
-
 
 + [Carl Andre](https://www.google.be/search?q=carl+andre+poems&espv=2&biw=1616&bih=1285&tbm=isch&tbo=u&source=univ&sa=X&sqi=2&ved=0ahUKEwibtYPJvb_PAhUBWBQKHaXgDdIQsAQIIg#imgrc=_)
 + [Marcel Broodthaers](http://bit.ly/2dnBrvs)
