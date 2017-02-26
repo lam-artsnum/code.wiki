@@ -2,7 +2,7 @@
 A. Warhol, Do It Yourself Sailboats  
 (Paint by numbers)
 
-#Code / Workshop B1
+#code.weweb.be
 
 > "Drawing is a verb"   
 > [Richard Serra](http://www.moma.org/explore/inside_out/2011/10/20/to-collect)
