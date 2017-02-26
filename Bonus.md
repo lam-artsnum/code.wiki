@@ -2,4 +2,5 @@
 + Recréez votre [Atlas à l'usage des artistes et des militaires](https://www.google.be/search?q=atlas+broodthaers&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjO05OZtK3SAhVHbhQKHZUwDEoQsAQIGw&biw=2597&bih=1276)
 + Créez un monochrome dont la couleur est la couleur moyenne de tous les pixels d'une image donnée.
 + A l'aide des fonctions natives de Processing, et de ce que nous avons vu jusqu'à présent, concevez une Horloge qui nous indique l'heure ou tout autre élément nous permettant de nous situer dans la journée (mais lié à l'heure réelle). Trouvez ce qu'il vous faut dans la référence.
++ A partir des [poèmes](https://www.google.be/search?q=carl+andre+poems&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjk0N34ya3SAhUhDsAKHRvUAfsQsAQIIg&biw=2560&bih=1276#imgrc=tF8tCT3JrOAJfM:) de [Carl Andre](https://www.google.be/search?q=carl+andre+poems&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjk0N34ya3SAhUhDsAKHRvUAfsQsAQIIg&biw=2560&bih=1276#tbm=isch&q=carl+andre&*) (par exemple), créez une composition sur base de texte uniquement et exportez-la au format PDF.
 
