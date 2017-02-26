@@ -145,3 +145,5 @@ Combinaisons, permutations, additions
 ## Julien Maire
 
 ![](http://www.makery.info/wp-content/uploads/2014/10/1-IMG_9599.jpg)
+
+![](http://v2.nl/events/julien-maire-man-at-work/leadImage_large)
