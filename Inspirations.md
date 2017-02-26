@@ -162,6 +162,6 @@ Combinaisons, permutations, additions
 
 ![](https://jonathanpuckey.com/projects/graphic-design-in-the-white-cube/resources/poster-5.jpg@thumb=3f3e48a2c865b2e8703ab474a9df4af5)
 
-## Jonathan Puckey
+## [Jonathan Puckey](https://jonathanpuckey.com/projects/lettering-tool/)
 
 ![](https://jonathanpuckey.com/projects/lettering-tool/resources/cover.jpg@thumb=3f3e48a2c865b2e8703ab474a9df4af5)
