@@ -38,17 +38,6 @@ http://www.liaworks.com/theprojects/monochromes/ .
 
 http://balldroppings.com/js/
 
-
-Manipuler/générer du texte
-Manipuler/générer des images
-..du son
-..de la video en temps réel
-..des données brutes
-
-
-XR6s .  
-Recréer son atlas à l'usage des artistes et des militaires
-
 Norman McLaren, Synchromy 
 http://www.youtube.com/watch?v=fq7m4ame3pI
 http://www.youtube.com/watch?v=2VrnXw9waJI
