@@ -151,3 +151,7 @@ Combinaisons, permutations, additions
 ## Olivier van Herpt
 
 ![](http://talent.stimuleringsfonds.nl/2016/site/assets/files/1119/olivier3.jpg)
+
+## Karl Gertner
+
+![](https://images.duckduckgo.com/iu/?u=http%3A%2F%2Fpage-spread.com%2Fwp-content%2Fuploads%2F06_213.jpg)
