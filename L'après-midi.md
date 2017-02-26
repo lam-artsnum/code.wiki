@@ -2,6 +2,7 @@
 + Les boucles (for, while..), à partir du damier
 + Interactivité
 + Le texte
++ Les tableaux
 + Les méthodes
 
 ###Les librairies.  
