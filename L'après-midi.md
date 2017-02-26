@@ -1,5 +1,5 @@
 [[images/car-trip.jpg]]
-Jacques-Henri Lartigue 
+Jacques-Henri Lartigue    
 Car Trip, Papa at 80 Kilometers an Hour (1913)
 
 ```Processing
