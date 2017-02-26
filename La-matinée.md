@@ -33,6 +33,7 @@ Design by numbers
 + Qu'est-ce que Processing?
 + Installer Processing (+ versions)
 + Principes de base
++ L'interface (programme, console, canevas..)
 + Structure d’un programme (Setup et draw)
 + La syntaxe et les commentaires
 + Les coordonnées
