@@ -3,6 +3,6 @@
 Vous trouverez également ci-dessous quelques références qui pourraient servir de base pour vos exercices.
 Il y a bien évidemment bien d'autres artistes ou designers qui pourraient convenir. Vous trouverez bien évidemment votre inspiration en faisant l'une ou l'autre recherche sur le web.
 
-[[images/drawing-width-code.jpg]]
+[[images/drawing-with-code.jpg]]
 
 https://fr.pinterest.com/nicobiev/drawing-with-code/
