@@ -155,3 +155,13 @@ Combinaisons, permutations, additions
 ## Karl Gertner
 
 ![](https://images.duckduckgo.com/iu/?u=http%3A%2F%2Fpage-spread.com%2Fwp-content%2Fuploads%2F06_213.jpg)
+
+## [Graphic Design In the White Cube](https://jonathanpuckey.com/projects/graphic-design-in-the-white-cube/) (Luna Maurer et Jonathan Puckey)
+
+![](https://jonathanpuckey.com/projects/graphic-design-in-the-white-cube/resources/brno14.jpg@thumb=3f3e48a2c865b2e8703ab474a9df4af5)
+
+![](https://jonathanpuckey.com/projects/graphic-design-in-the-white-cube/resources/poster-5.jpg@thumb=3f3e48a2c865b2e8703ab474a9df4af5)
+
+## Jonathan Puckey
+
+![](https://jonathanpuckey.com/projects/lettering-tool/resources/cover.jpg@thumb=3f3e48a2c865b2e8703ab474a9df4af5)
