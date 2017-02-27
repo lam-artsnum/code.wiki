@@ -111,8 +111,7 @@ void draw() {
 
 ###Variables, conditions, opérateurs logiques (Introduction)
 + Les variables (déclaration, assignation, variables natives, PImage..)
-+ Les conditions
-+ Les opérateurs logiques
++ [Les conditions et opérateurs logiques](https://fr.flossmanuals.net/processing/les-conditions/)
 + keyPressed, [Save](https://processing.org/reference/save_.html) (save("nomPrenom-option.png");)
 
 > Exercice: [[Damier]] + Variations
