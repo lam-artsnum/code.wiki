@@ -48,6 +48,7 @@
 + http://recodeproject.com/
 + [An Informal Catalogue of Slit-Scan Video Artworks and Research](http://www.flong.com/texts/lists/slit_scan/)
 + Rappel sur les librairies
++ [Hello World!](https://vimeo.com/74725118), un film à propos de Processing
 
 #Autres liens
 + [Couleurs du web](https://fr.wikipedia.org/wiki/Couleur_du_Web) et [Gestion des couleurs](http://www.guide-gestion-des-couleurs.com/introduction-gestion-des-couleurs.html)
