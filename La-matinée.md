@@ -90,16 +90,10 @@ void draw() {
 + La console (print, println) 
 
 ```processing
-// Déclaration des variables
-int largeur;
-int hauteur;
-
-//Initialise le programme
 void setup() {
   size(600,400);
 }
 
-// Boucle du programme
 void draw() {
     printl("Position : "+mouseX+", "+mouseY);
 }
