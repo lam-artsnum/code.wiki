@@ -104,9 +104,11 @@ void draw() {
 
 ###Couleur
 + Couleurs (rgba, stroke, fill, srokeWeight, smooth)
++ La transparence
 + Random
 
-> Exercice: [[Formes simples]] + Exports et dossiers
+> Affichez une forme, sans contour, remplie de couleur juste dans le setup()
+> Exercice: [[Formes simples]] + [[Export et sauvegarde de vos travaux]]
 
 ![](http://md1.libe.com/photo/662299-card31.jpg?modified_at=1405084608&width=750)
 
