@@ -92,19 +92,20 @@ void draw() {
 ```processing
 void setup() {
   size(600,400);
+  fill(0);
 }
 
 void draw() {
-    printl("Position : "+mouseX+", "+mouseY);
+    //println("Position : "+mouseX+", "+mouseY);
+    text(mouseX+", "+mouseY,mouseX, mouseY);
 }
 ```
 
 ###Couleur
 + Couleurs (rgba, stroke, fill, srokeWeight, smooth)
 + Random
-Exercice: [[Formes simples]]
 
-> Exercice 1 + Exports et dossiers
+> Exercice: [[Formes simples]] + Exports et dossiers
 
 ![](http://md1.libe.com/photo/662299-card31.jpg?modified_at=1405084608&width=750)
 
@@ -114,6 +115,5 @@ Exercice: [[Formes simples]]
 + Les opérateurs logiques
 + keyPressed, [Save](https://processing.org/reference/save_.html) (save("nomPrenom-option.png");)
 
-Exercice: [[Damier]]
-`Ex. Création d'images`
+> Exercice: [[Damier]] + Variations
 
