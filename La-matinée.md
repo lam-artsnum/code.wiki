@@ -83,15 +83,27 @@ void draw() {
 
 ![](https://twenty2.net/wordpress/wp-content/uploads/2012/08/8_22_12_sol_sign.jpg)
 
-###Notions de base
-+ Structure et lecture d'un programme
-+ La console (print, println)
-+ Les commentaires et la syntaxe 
-
 ###Formes simples   
 + Le système de coordonnées
 + Formes simples et premières variables (line, rect, ellipse..) + [Shapes](https://processing.org/reference/beginShape_.html)
 + Courbes de Bezier
++ La console (print, println) 
+
+```processing
+// Déclaration des variables
+int largeur;
+int hauteur;
+
+//Initialise le programme
+void setup() {
+  size(600,400);
+}
+
+// Boucle du programme
+void draw() {
+    printl("Position : "+mouseX+", "+mouseY);
+}
+```
 
 ###Couleur
 + Couleurs (rgba, stroke, fill, srokeWeight, smooth)
