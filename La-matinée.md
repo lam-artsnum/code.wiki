@@ -1,10 +1,10 @@
 [Der Lauf Der Dinge](https://vimeo.com/175928976)   
 Peter Fischli & David Weiss
 
+> Comme dans n'importe quel dessin, l'ordre des opérations est important pour déterminer le rendu final. Ce principe s'applique même en dehors de Processing: « S'habiller, sortir, aller au travail » ne donnera pas le même résultat que « sortir, aller au travail, s'habiller ». (Floss Manuals, Processing)
+
 ![](http://nicolasbieva.be/wp-content/uploads/2016/10/svg.png)   
 [SVG](https://fr.wikipedia.org/wiki/Scalable_Vector_Graphics)
-
-> Comme dans n'importe quel dessin, l'ordre des opérations est important pour déterminer le rendu final. Ce principe s'applique même en dehors de Processing: « S'habiller, sortir, aller au travail » ne donnera pas le même résultat que « sortir, aller au travail, s'habiller ». (Floss Manuals, Processing)
 
 #Le code?
 + Les objectifs du workshop
