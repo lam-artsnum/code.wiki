@@ -1,5 +1,7 @@
 #En PNG (bitmap)
 
+nicolasbieva@gmail.com
+
 Il existe différentes façon d'exporter une image. La fonction "save" est la plus simple à mettre en oeuvre. Veillez cependant à la placer au bon endroit dans votre sketch. Ce que vous dessinez après la commande ne sera pas exporté.
 
 `save("diagonal.tif");`
