@@ -107,13 +107,13 @@ void draw() {
 + La transparence
 + Random
 
-> Affichez une forme, sans contour, remplie de couleur juste dans le setup()
+> Affichez une forme, sans contour, remplie de couleur juste dans le setup()   
 > Exercice: [[Formes simples]] + [[Export et sauvegarde de vos travaux]]
 
 ![](http://md1.libe.com/photo/662299-card31.jpg?modified_at=1405084608&width=750)
 
 ###Variables, conditions, opérateurs logiques (Introduction)
-+ Les variables (déclaration, assignation, variables natives, PImage..)
++ Les variables (déclaration, assignation, variables natives, PImage..) - int, float, color, string...
 + [Les conditions et opérateurs logiques](https://fr.flossmanuals.net/processing/les-conditions/)
 + keyPressed, [Save](https://processing.org/reference/save_.html) (save("nomPrenom-option.png");)
 
