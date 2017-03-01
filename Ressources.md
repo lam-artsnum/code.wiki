@@ -28,7 +28,7 @@
 + Processing reference
 + https://www.youtube.com/user/shiffman
 + [P5js reference](https://p5js.org/reference/)
-+ https://fr.flossmanuals.net/processing/introduction/
++ [Floss manuals](https://fr.flossmanuals.net/processing/introduction/) ou [à cette adresse](http://flossmanuals.developpez.com/tutoriels/processing/)
 + https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 + [Binary numbers](https://youtu.be/l1SjnIuYPGg?list=PLG8vJUg0ALmssb3E-Yekn314MyeVCX2-7)
 + Sound
