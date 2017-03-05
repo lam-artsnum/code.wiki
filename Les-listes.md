@@ -20,35 +20,38 @@ C'est d'ailleurs pour cette raison qu'il faut indiquer le mot int, car Processin
 
 Notez que sur certains claviers francophones ou sur certaines plates-formes, il est parfois difficile de localiser le crochet d'ouverture « [ » et de fermeture « ] ». Sur un clavier français d'ordinateur Apple, par exemple, il faut appuyer en même temps sur les 3 touches {alt} + {maj} + ( pour le crochet d'ouverture, et {alt} + {maj} + ) pour le crochet de fermeture. Par ailleurs, on doit taper {alt} + ( pour l'accolade d'ouverture et {alt} + ( pour l'accolade de fermeture.
 
-Créer une liste vide
+##Créer une liste vide
 
 Bien qu'elle soit lisible, cette méthode de création directe ne marchera pas avec des éléments comme les sons ou les images. À cause de cette limitation, vous risquez d'utiliser rarement cette méthode.
 
 Déclarer une liste se fera donc le plus souvent de la manière suivante : type[] nomDeLaListe = new type[NOMBRE D'ÉLÉMENTS]. L'exemple ci-dessous crée une liste de trois nombres entiers. Attention ! Au moment où la liste dénommée numbers est créée, celle-ci est constituée d'une suite de cases vides qui ne contiennent aucune valeur.
-
+```Processing
 int[] numbers = new int[3]; 
+```
 Le chiffre 3 entre accolades indique que nous créons une liste de 3 cases actuellement vides.
 
-illustration_creation_liste.png
+![illustration_creation_liste.png](images/listes_02)
 
-Remplir la liste
+##Remplir la liste
 
 Placer des valeurs dans une liste fonctionne de la même manière qu'assigner une valeur à une variable. Il faut en plus préciser à quelle position de la liste on ajoute la valeur.
-
+```Processing
 numbers[0] = 90;
 numbers[1] = 150;
 numbers[2] = 30;
+```
 La première position de la liste commençant par 0, si nous créons une liste de 3 valeurs, les cases les contenant seront donc numérotées de 0 à 2. On passe d'une position de la liste à une autre en l'incrémentant de 1.
 
-Utiliser le contenu d'une liste
+##Utiliser le contenu d'une liste
 
 Utiliser l'élément d'une liste est similaire également à l'utilisation d'une variable. Il faut juste préciser la position de l'élément en question :
-
+```Processing
 println( numbers[0] );
+```
 A nouveau, notez que l'ordinateur commence à compter à la position 0 et non pas 1. Si nous demandons la valeur numbers[2], Processing nous donnera la valeur à la troisième position et non pas à la deuxième. Un bon moyen pour se rappeler cette particularité,  c'est de considérer que Processing compte de la manière suivante : zérotième, premier, deuxième, troisième, etc. La zérotième valeur concerne la valeur au début de la liste.
 
 Dans l'exemple ci-dessous nous utilisons une boucle pour calculer la somme de tous les éléments de la liste déclarée précédemment :
-
+```Processing
 int[] numbers = new int[3];
 
 numbers[0] = 90;
@@ -62,9 +65,10 @@ for (int i = 0; i < 3; i++) {
 }
 
 println(somme);
+```
 Le programme devrait afficher le résultat suivant dans votre console, tout en bas de la fenêtre Processing :
 
-processing_listes_console_1.png
+![processing_listes_console_1.png](images/listes_03.png)
 Quelques éléments supplémentaires d'explication pour mieux comprendre le fonctionnement de ce programme. Tout d'abord, nous créons une variable qui contiendra la somme de toutes les valeurs. Elle débute à zéro.
 
 Ensuite, nous enclenchons une boucle qui se répétera 3 fois, en additionnant à chaque fois la prochaine valeur à la somme. Ici nous pouvons voir la relation étroite qui existe entre une liste et une boucle for(). La valeur i permet de passer une à une dans chacune des valeurs de la liste, en commençant avec la  position zéro, ensuite la position 1, et enfin la position 2.
