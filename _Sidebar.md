@@ -12,6 +12,6 @@
 * [Partagez les vôtres](https://docs.google.com/spreadsheets/d/1xHMDRzbQSlBONT7Noc47DAbuG1N89bxUck6opPPqwio/edit?usp=sharing)
 * [[Repères]]
     * [[Variables]]
-    * [[Conditions]]
+    * [[Les conditions]]
     * [[Boucles]]
     * [[Méthodes]]
