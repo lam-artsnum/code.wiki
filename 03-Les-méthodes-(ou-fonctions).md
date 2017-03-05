@@ -232,7 +232,7 @@ void draw() {
 ```
 En lançant l'exécution du programme ci-dessus, la console de Processing affichera le message d'erreur suivant :
 
-![var_error.tiff](images/methodes_01.png)
+![var_error.tiff](images/methodes_06.png)
 
 Pour qu'une variable soit accessible à tout votre programme il faut la déclarer en en-tête comme ceci :
 
