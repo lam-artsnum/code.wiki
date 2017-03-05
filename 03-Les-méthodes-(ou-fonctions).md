@@ -127,7 +127,7 @@ dessinerMouton();
 ```
 Chaque fois que Processing tombe sur le mot dessinerMouton(), il vérifie si ce mot existe en tant que méthode quelque part dans le programme. Si cette méthode existe, il fait un détour par cette méthode et fait tout ce qui s'y trouve.
 
-illustration_appel_methode.png
+![illustration_appel_methode.png](https://www.flossmanualsfr.net/processing/_booki/processing/static/Processing-methodes-illustration_appel_methode-fr-old.png)
 
 S'il ne trouve pas cette méthode — et qu'elle n'existe pas ailleurs dans la liste des fonctionnalités proposées directement par Processing —, votre programme s'arrêtera avec une erreur d'exécution.
 
