@@ -1,6 +1,5 @@
 * [[Home]]
-* [[La matinée]]
-* [[L'après-midi]]
+* [[La journée]]
 * [[Export et sauvegarde de vos travaux]]
 * [[Exercices et remises]]
     * [[Formes simples]]
