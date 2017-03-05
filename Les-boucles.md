@@ -33,7 +33,7 @@ Ce type de boucle permet de répéter une série d'instructions un nombre de foi
 
 L'exemple ci-dessous va afficher des rectangles blancs côte à côte qui auront chacun 10 pixels de large sur toute la largeur de l'espace de dessin. Ils seront espacés de 5 pixels. Nous allons afficher le premier rectangle aux coordonnées 0,0. Les suivants seront affichés aux coordonnées 15,0 puis 30,0 et ainsi de suite. Notre boucle va incrémenter sa variable de 15 pixels à chaque étape. Comme nous voulons remplir toute la largeur de l'espace de dessin, la valeur maximale sera égale à la largeur (width) de cette fenêtre de visualisation.
 
-Screen_shot_2010_09_08_at_14.23.52
+![Screen_shot_2010_09_08_at_14.23.52](images/boucles_02.png)
 
 ```Processing
 for (int i = 0; i < width; i = i + 15) {
@@ -49,7 +49,8 @@ Les boucles for peuvent aussi être utilisées comme des compteurs. On leur donn
 
 Cette méthode implique davantage de calculs mathématiques pour exploiter la variable au sein de la boucle.
 
-Boucle3
+![Boucle3](images/boucles_03.png)
+
 ```Processing
 for (int i = 0; i < 5; i = i + 1) {
   rect(i, 0, 10, 10);
@@ -57,7 +58,8 @@ for (int i = 0; i < 5; i = i + 1) {
 ```
 Nous voyons dans l'exemple ci-dessus que les rectangles sont empilés les uns sur les autres. Puisque notre variable i aura des valeurs de 0 à 5 et que nous l'utilisons telle quelle pour placer les rectangles dans l'espace, ceux-ci seront placés aux coordonnées 0,0 ; 1,0; 2,0; 3,0; 4,0. Seul le dernier sera entièrement visible. Pour obtenir le même résultat que l'exemple précédent, il faut multiplier la variable. Dans le cas présent nous allons la multiplier par 15 (10 pour la largeur du rectangle et 5 de marge). Ils sont ainsi disposés tous les 15 pixels. Nous pourrions également utiliser le chiffre du compteur pour réaliser d'autres opérations.
 
-Boucle4
+![Boucle4](images/boucles_04.png)
+
 ```Processing
 for (int i = 0; i < 5; i = i + 1) {
   rect(i * 15, 0, 10, 10);
@@ -68,8 +70,9 @@ for (int i = 0; i < 5; i = i + 1) {
 
 Les boucles peuvent s'imbriquer les une dans les autres. Cette technique permet de rapidement passer à des visualisations à deux, voir trois dimensions. Lorsqu'on imbrique des boucles, il faut prendre garde au nom que l'on donne à la variable de chaque boucle. En effet si elles se nomment toutes i, le programme va mélanger les boucles. Chaque variable de chaque boucle doit avoir un nom propre. Par exemple : i, j, k, etc. ou si elles sont liées à des dimensions : x, y et z.
 
-Boucle de départ
-Boucle5
+##Boucle de départ
+
+![Boucle5](images/boucles_05.png)
 
 ```Processing
 translate(7, 7);
@@ -80,7 +83,7 @@ for (int x = 0; x < 6; x = x + 1) {
 ```
 
 ##Deux boucles
-Boucle6
+![Boucle6](images/boucles_06.png)
 ```Processing
 translate(7, 7);
  
@@ -97,7 +100,7 @@ for (int y = 0; y < 6; y = y + 1) {
 ##Trois boucles
 Dans cet exemple nous introduisons un espace 3D. Pour placer nos rectangles dans la profondeur, nous devons utiliser la méthode translate().
 
-Boucle7
+![Boucle7](images/boucles_07.png)
 ```Processing
 size(100, 100, P3D);
 
@@ -121,4 +124,4 @@ for (int z = 0; z < 6; z = z + 1) {
 ##Variations
 Voici une série de variations des exemples ci-dessous qui utilisent les méthodes fill(), scale() ou rotate(). A vous d'expérimenter les transformations au sein de boucles.
 
-samples
+ ![samples](images/boucles_08.png)
