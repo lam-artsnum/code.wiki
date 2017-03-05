@@ -16,7 +16,7 @@ int entier;
 entier = 3;
 print(entier);
 ```
-var_int.tiff
+![var_int.tiff](images/variables_02.png)
 
 ##float
 
@@ -26,7 +26,7 @@ float decimal;
 decimal = PI;
 print(decimal);
 ```
-float_var.tiff
+![float_var.tiff](images/variables_03.png)
 ##double
 
 Il s'agit également de nombre avec décimales, mais qui fournissent davantage de précision que le type float.
@@ -35,7 +35,7 @@ double long_decimal;
 long_decimal = PI;
 print(long_decimal);
 ```
-double_var.tiff
+![double_var.tiff](images/variables_04.png)
 
 ##boolean
 
@@ -45,7 +45,7 @@ boolean vraifaux;
 vraifaux = true;
 println(vraifaux);
 ```
-char_bool
+![char_bool](images/variables_05_boolean.jpg)
 
 ##char
 
@@ -55,7 +55,7 @@ char lettre;
 lettre = 'A';
 print(lettre);
 ```
-char_var.tiff
+![char_var.tiff](images/variables_06.png)
 
 ##string
 
@@ -65,7 +65,7 @@ String texte;
 texte = "Bonjour!";
 print(texte);
 ```
-string_var.tiff
+![string_var.tiff](images/variables_07.png)
 
 ##color
 
