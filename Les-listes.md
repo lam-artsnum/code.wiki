@@ -170,8 +170,8 @@ Imaginons que nous avons au départ l'image d'une mystérieuse dame dans un fich
 
 Si nous importons cette image dans Processing, nous pouvons l'utiliser pour récupérer la couleur d'un pixel en particulier en entrant à l'intérieur de sa liste de couleurs. Cette liste s'appelle pixels[]
 
-[mona_pixel2.tiff](images/listes_06.tiff)
-
+[mona_pixel2.tiff](images/listes_06.png)
+```Processing
 size(512,256);
 
 PImage lhooq;
@@ -191,26 +191,28 @@ rect(256,0,256,256);
 stroke(0);
 line(x-5,y,x+5,y);
 line(x,y-5,x,y+5);
+```
 Les deux lignes les plus importantes sont soulignées en gras dans le code :
-
+```Processing
 int index = x + (y * lhooq.width);
 color c = lhooq.pixels[index];
+```
 Nous vous rappelons qu'une image n'est rien d'autre qu'une liste de pixels,  une image étant notamment composée non pas d'une mais de plusieurs couleurs. Dans Processing, les variables de type PImage servent d'ailleurs à stocker les valeurs de ces pixels dans une longue liste linéaire.
 
-illustration_liste_pixels_lineaire_1.png
+![illustration_liste_pixels_lineaire_1.png](images/listes_07.png)
 
 Ce que nous voyons comme une liste à deux {x,y} dimensions, PImage la voit en une seule dimension. Si nous voulons trouver une valeur à la position {2,1}, en réalité il faut indiquer que nous voulons la position 17 de l'image. En effet, entre un point sur une ligne et le point correspondant sur la prochaine ligne, il existe 16 pixels. Autrement dit, PImage doit compter 16 pixels chaque fois qu'il veut descendre une ligne.
 
 C'est pour cette raison que la formule pour identifier un pixel dans une image s'écrit {x + (largeur image} * y}. Pour chaque ligne y, il existe une largeur de valeurs x qu'il faut dépasser.
 
-Colorier les pixels dans une image
+##Colorier les pixels dans une image
 
 Nous pouvons aller encore plus loin dans l'utilisation du principe de listes appliqué à la description interne d'une image dans Processing. Il est possible en effet de créer nos propres variables de type PImage et d'assigner à ses pixels des couleurs, à l'aide de variables de type color. Les pixels de l'image sont accessibles au moyen d'un chiffre numéroté à partir de zéro, comme dans n'importe quelle liste.
 
-illustration_liste_p_image02
+![illustration_liste_p_image02](images/listes_08.png)
 
 Dans cet exemple, on dessine une grille de trois pixels par trois. Nous allons dessiner cette image plus grande en l'étirant à 80 x 80 pixels afin de mieux la voir.
-
+```Processing
 PImage img = createImage(3, 3, ARGB);
 img.loadPixels();
 img.pixels[0] = color(255, 0, 0);
@@ -224,6 +226,7 @@ img.pixels[7] = color(127, 127, 127, 255);
 img.pixels[8] = color(255, 255, 255, 0);
 img.updatePixels();
 image(img, 10, 10, 80, 80);
+```
 Notez qu'il faut indiquer à Processing que nous allons modifier une image via loadPixels() et que nous avons terminé de modifier l'image via updatePixels(). En l'absence de ces instructions, on risque de ne pas voir les résultats de notre modification dans la liste.
 
 Notez également que vous pourriez aussi réaliser ce genre de peinture à numéro en utilisant des répétitions.
