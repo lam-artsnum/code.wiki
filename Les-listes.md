@@ -170,7 +170,7 @@ Imaginons que nous avons au départ l'image d'une mystérieuse dame dans un fich
 
 Si nous importons cette image dans Processing, nous pouvons l'utiliser pour récupérer la couleur d'un pixel en particulier en entrant à l'intérieur de sa liste de couleurs. Cette liste s'appelle pixels[]
 
-[mona_pixel2.tiff](images/listes_06.png)
+![mona_pixel2.tiff](images/listes_06.png)
 ```Processing
 size(512,256);
 
