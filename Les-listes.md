@@ -4,16 +4,17 @@ On peut mettre de nombreux genres de choses dans une variable : un chiffre, un c
 
 Les listes permettent de stocker un nombre fixé d'avance de données ou d'objets dans une même variable. Au lieu de créer 20 variables pour stocker 20 valeurs différentes d'un même genre, nous pouvons créer un seul contenant pour ces 20 valeurs et y accéder une par une via cette seule et unique variable.
 
-Créer une liste
+##Créer une liste
 
 Si nous utilisons des éléments dits fondamentaux, comme les chiffres, il est très facile de fabriquer une liste :
-
+```Processing
 int[] numbers = {90,150,30};
+```
 Le signe du double crochet signifie qu'il ne s'agit plus d'une variable avec un seul entier à l'intérieur, mais d'une liste d'entiers avec plusieurs valeurs à l'intérieur. Ensuite nous remplissons cette liste dénommée numbers (nous aurions très bien pu lui donner un autre nom) avec les valeurs notées entre les accolades.
 
 L'ordinateur créera assez d'emplacements dans la mémoire et placera chacune des valeurs dans les cases correspondantes :
 
-illustration_remplissage_liste.png
+![illustration_remplissage_liste.png](images/listes_01.png)
 
 C'est d'ailleurs pour cette raison qu'il faut indiquer le mot int, car Processing a besoin de connaître la taille de chaque case de la liste (dans ce cas précis, nous lui indiquons à l'aide de cette instruction qu'il s'agit de nombres entiers). S'il s'agissait d'images, comme on le verra plus loin, chaque case de la liste aurait besoin de davantage de place.
 
