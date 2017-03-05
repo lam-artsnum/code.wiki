@@ -3,7 +3,6 @@ En fin de journée, déplacez tous vos travaux et images dans votre répertoire 
 
 ##Remise de vos travaux
 + Créez un dossier dans votre dossier "Documents".
-+ Nommez votre dossier comme suit: 
-> **_nom-prenom**
++ Nommez votre dossier comme suit:**_nom-prenom**    
 + n'utilisez pas d'espace, d'accents ou de caractères spéciaux dans vos noms de fichiers ou de dossiers.
 + En fin de journée (ou en cours de journée lorsqu'un travail est terminé), déplacez tous vos fichiers vers ce répertoire. C'est celui-là que nous reprendrons.
