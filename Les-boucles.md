@@ -2,7 +2,7 @@ Les répétitions, ou boucles, permettent d'exécuter une série d'instructions 
 
 L'exemple ci-dessous va nous permettre d'illustrer simplement cette notion. L'objectif est de réaliser un dessin affichant dix lignes noires horizontales. Le premier code contient dix fois l'instruction line(), le second code est réalisé à partir d'une boucle. Le résultat des deux codes est le même, la différence se situant au niveau de la longueur du code, l'un étant plus rapide à saisir (et ultérieurement à modifier) que l'autre.
 
-dessin_10lignes
+![dessin_10lignes](images/boucles_01.png)
 
 ```Processing
 line(0, 0, 100, 0);
