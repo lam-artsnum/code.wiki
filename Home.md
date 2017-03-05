@@ -1,6 +1,4 @@
-![Andy Warhol, Do It Yourself](http://www.post-gazette.com/image/2016/05/13/ca0,0,1500,1079/DYISailboats.jpg)   
-A. Warhol, Do It Yourself Sailboats  
-(Paint by numbers)
+
 
 #code.weweb.be
 
@@ -20,3 +18,26 @@ Manipulation et la génération de textes, traitement de vidéos en temps réel,
 Notre souhait est que cette journée puisse être, pour tous, une porte ouverte vers de **nouvelles possibilités**, et puisse enrichir votre travail et votre démarche personnelle, vous amenant à une **plus grande autonomie**, à la fois technique et artistique.
 
 Il est important de noter que **ce workshop s'adresse à tous** les étudiants de B1, quelque soit leur option, ou leur niveau de connaissance en la matière. Il a été conçu comme tel.
+
+```Processing
+int xPoints[] = new int [50];
+int yPoints[] = new int [50];
+
+void setup() {
+  size(800,600);
+  background(255);
+  frameRate(1);
+  strokeWeight(0.4);
+  smooth();
+}
+void draw() {
+  background(255);
+  for (int i=0; i<50; i++) {
+    xPoints[i] = int(random(20,width-20));
+    yPoints[i] = int(random(20,height-20));
+    for (int j=0; j<i; j++) {
+      line(xPoints[i], yPoints[i], xPoints[j],yPoints[j]);
+    }
+  }
+}
+```
