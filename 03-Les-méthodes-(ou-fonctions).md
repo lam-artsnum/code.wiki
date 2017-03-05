@@ -118,11 +118,13 @@ Ensuite, au sein des accolades de la méthode setup(), nous définissons la tail
   background(153,204,255);
 ```
 Vous vous êtes peut-être posé la question du rôle de smooth() dans notre programme. Optionnelle, cette ligne de code permet toutefois d'améliorer le rendu des lignes en lissant leur tracé : elles apparaissent ainsi plus jolies sur l'écran de l'ordinateur.
-
-##smooth();
+```Processing
+smooth();
+```
 Enfin, nous dessinons notre mouton, en faisant appel à une méthode que nous avons définie plus bas dans le programme.
-
-##dessinerMouton();
+```Processing
+dessinerMouton();
+```
 Chaque fois que Processing tombe sur le mot dessinerMouton(), il vérifie si ce mot existe en tant que méthode quelque part dans le programme. Si cette méthode existe, il fait un détour par cette méthode et fait tout ce qui s'y trouve.
 
 illustration_appel_methode.png
