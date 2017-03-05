@@ -71,7 +71,7 @@ print(texte);
 
 Sers à stocker une couleur. Cette variable est utile lorsqu'on veut réutiliser souvent les mêmes couleurs.
 
-damier.tiff
+![damier.tiff](images/variables_08.png)
 ```Processing
 noStroke();
 color blanc = color(255, 255, 255);
