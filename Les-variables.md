@@ -1,3 +1,5 @@
+> Source: [Floss manuals](https://www.flossmanualsfr.net/processing/ch016_les-variables)
+
 Une variable est une donnée que l'ordinateur va stocker dans l'espace de sa mémoire. C'est comme un compartiment dont la taille n'est adéquate que pour un seul type d'information. Elle est caractérisée par un nom qui nous permettra d'y accéder facilement.
 
 ![illustration_variables_memoire_1.png](images/variables_01.png)
