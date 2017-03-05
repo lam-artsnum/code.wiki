@@ -150,7 +150,7 @@ En concaténant les mots « image_ », la valeur de la variable i, et « .png »
 
 Pour que cette technique marche, il faut juste préparer au préalable des fichiers d'images dans votre dossier data. Voici, par exemple, un dossier data contenant 20 fichiers d'images :
 
-![fenetre_importer_20_images.png](images.listes_05.png)
+![fenetre_importer_20_images.png](images/listes_04.png)
 
 Une fois chacune de ces images importées dans notre programme, nous dessinons l'image quelque part dans le sketch en écrivant :
 ```Processing
@@ -166,11 +166,11 @@ Vous pouvez accéder directement aux pixels d'une image en demandant un accès d
 
 Imaginons que nous avons au départ l'image d'une mystérieuse dame dans un fichier nommé lhooq.png
 
-lhooq.png
+![lhooq.png](images/listes_05.png)
 
 Si nous importons cette image dans Processing, nous pouvons l'utiliser pour récupérer la couleur d'un pixel en particulier en entrant à l'intérieur de sa liste de couleurs. Cette liste s'appelle pixels[]
 
-mona_pixel2.tiff
+[mona_pixel2.tiff](images/listes_06.tiff)
 
 size(512,256);
 
