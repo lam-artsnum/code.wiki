@@ -211,7 +211,7 @@ void setup() {
 ```
 La console de Processing affichera :
 
-![multip_result.tiff]((images/methodes_05.png)
+![multip_result.tiff](images/methodes_05.png)
 
 ##La portée des variables
 
