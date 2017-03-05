@@ -30,7 +30,7 @@ int[] numbers = new int[3];
 ```
 Le chiffre 3 entre accolades indique que nous créons une liste de 3 cases actuellement vides.
 
-![illustration_creation_liste.png](images/listes_02)
+![illustration_creation_liste.png](images/listes_02.png)
 
 ##Remplir la liste
 
@@ -75,10 +75,10 @@ Ensuite, nous enclenchons une boucle qui se répétera 3 fois, en additionnant �
 
 Si vous vous mettez à analyser le code de programmes consultables en ligne, par exemple dans les sketchs librement mis à disposition sur OpenProcessing, vous verrez beaucoup de code avec « quelqueChose[i] ».
 
-Une suite d'images
+##Une suite d'images
 
 Un des usages les plus pratiques des listes concerne l'importation de médias dans Processing. Imaginons que nous voulons importer cinq images dans Processing destinées ensuite à être utilisées dans un sketch. Sans employer les listes, il faudrait écrire quelque chose comme ceci :
-
+```Processing
 PImage photo1;
 photo1 = loadImage("photo_1.png");
 image(photo1,0,0);
@@ -98,10 +98,11 @@ image(photo4,150,0);
 PImage photo5;
 photo5 = loadImage("photo_5.png");
 image(photo5,200,0);
+```
 Certes, cet exemple reste encore relativement gérable dans la mesure où vous faites appel à seulement 5 images. Cela étant, les occasions d'erreurs de saisie sont nombreuses. En écrivant ces quelques lignes pour ce manuel, nous-mêmes avons plusieurs fois effectué des erreurs de frappe, notamment en oubliant de changer un chiffre que nous venions de copier d'une ligne précédente !
 
 Une meilleure façon d'écrire cet exemple serait d'utiliser des listes :
-
+```Processing
 PImage[] images = new PImage[5];
 
 images[0] = loadImage("image_0.png");
@@ -115,12 +116,13 @@ image( images[1], 50, 0);
 image( images[2], 100, 0);
 image( images[3], 150, 0);
 image( images[4], 200, 0);
+```
 En utilisant une liste, on peut mettre toutes nos images dans une seule variable qui doit être initialisée qu'une seule fois : PImage[] images = new PImage[5]. Ensuite, il suffit de remplir chaque valeur de fichier pour chacun des emplacements dans la liste.
 
 Mais même cette écriture est trop longue. Comment allez-vous faire, par exemple, lorsque vous aurez 200 images, voire 2.000 ? Allez-vous vraiment écrire 200 fois toutes ces lignes ? Et comment ferez-vous lorsque vous voudrez changer le nom des fichiers importés ?
 
 Voici la meilleure manière d'importer une suite d'images :
-
+```Processing
 size(500,500);
 
 PImage[] images = new PImage[20];
@@ -129,29 +131,34 @@ for(int i=0; i<images.size(); i++) {
   images[i] = loadImage("image_" + i + ".png");
   image( images[i], random(width), random(height) );
 }
+```
 En utilisant une répétition for(), nous pouvons désormais importer autant d'images que nous voulons.
 
 Tout d'abord, nous créons la liste d'images. Il s'agit au départ d'une liste vide :
-
+```Processing
 PImage[] images = new PImage[20];
+```
 Ensuite nous récupérons la longueur de cette liste en demandant à la liste elle-même combien d'éléments elle contient via images.size() et utilisons cette longueur dans la répétition for().
-
+```Processing
 for(int i=0; i<images.size(); i++)
+```
 Nous pouvons même automatiser l'importation des images en utilisant la valeur i pour composer le nom du fichier des images dans le dossier data. En utilisant le signe « + », on peut concaténer deux mots ensemble, ce qui veut dire que nous allons assembler deux mots/signes en un seul message.
-
+```Processing
 images[i] = loadImage("image_" + i + ".png");
+```
 En concaténant les mots « image_ », la valeur de la variable i, et « .png », nous obtenons un message qui ressemblerait à quelque chose comme « image_42.png ». De cette manière, nous pouvons utiliser une seule ligne de code pour faire rentrer autant d'images que nous voulons. Si la variable i contient la valeur de 9, le nom du fichier importé sera image_9.png. Si la variable i contient la valeur 101, le nom du fichier importé sera image_101.png.
 
 Pour que cette technique marche, il faut juste préparer au préalable des fichiers d'images dans votre dossier data. Voici, par exemple, un dossier data contenant 20 fichiers d'images :
 
-fenetre_importer_20_images.png
+![fenetre_importer_20_images.png](images.listes_05.png)
 
 Une fois chacune de ces images importées dans notre programme, nous dessinons l'image quelque part dans le sketch en écrivant :
-
+```Processing
 image( images[i], random(width), random(height) );
+```
 A l'aide de l'instruction random, cette ligne de code affiche une image (0, 1, 2, 3, ...) qui sera placée à chaque fois de façon aléatoire sur l'axe x et sur l'axe y de l'espace de dessin. Les deux valeurs width et height permettent de connaître automatiquement la taille de la fenêtre de visualisation utilisée par le sketch. En faisant appel à elles, on précise les limites verticales et horizontales maximales où doivent se positionner les images, l'instruction random() ayant pour fonction de générer un nombre au hasard ne dépassant pas la valeur mentionnée entre ses parenthèses.
 
-Une suite de pixels
+##Une suite de pixels
 
 Il se trouve que vous connaissiez déjà les listes et que vous vous en serviez déjà sans le savoir. Par exemple, si vous avez lu le chapitre sur les images vous savez déjà qu'une variable de type PImage ne contient pas une seule valeur mais plusieurs, à moins que votre image ne fasse qu'un pixel de large et un pixel de haut. À part cette exception rare, votre image contient un ensemble de valeurs qui représentent l'ensemble des pixels qui doivent former l'image. C'est cet ensemble qui s'appelle une liste.
 
