@@ -19,6 +19,8 @@ Notre souhait est que cette journée puisse être, pour tous, une porte ouverte 
 
 Il est important de noter que **ce workshop s'adresse à tous** les étudiants de B1, quelque soit leur option, ou leur niveau de connaissance en la matière. Il a été conçu comme tel.
 
+![Sol LeWitt](https://mc560.files.wordpress.com/2016/08/lewitt.jpg)
+
 ```Processing
 int xPoints[] = new int [50];
 int yPoints[] = new int [50];
