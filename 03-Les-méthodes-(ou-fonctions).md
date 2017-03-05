@@ -20,7 +20,7 @@ mouton(155,88);
 ```
 L'objectif, c'est de regrouper des éléments complexes du programme dans des mots clés que vous pouvez appeler autant de fois que vous le voulez, tout en les mélangeant avec les mots clés Processing. Ce procédé appelé encapsulation vous éloigne apparemment de votre code, mais c'est pour vous en donner un nouvel accès simplifié en le rendant davantage lisible. Cela permet également d'éviter les répétitions inutiles. Un peu plus d'ordre, pour un peu moins de copier-coller.
 
-dessinerMouton
+![dessinerMouton](https://www.flossmanualsfr.net/processing/_booki/processing/static/Processing-Variables-dessinerMouton-fr-old.png)
 
 ##Mots clés
 
