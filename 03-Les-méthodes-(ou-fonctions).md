@@ -54,7 +54,7 @@ void setup() {
 
 Dans l'exemple qui suit, nous allons créer une méthode dessinerMouton() qui contient des instructions pour dessiner un mouton.
 
-##quatre_moutons
+![quatre_moutons](https://www.flossmanualsfr.net/processing/_booki/processing/static/Processing-Variables-quatre_moutons-fr-old.png)
 
 En fait, ce mouton est caché dans une boîte, alors on ne voit qu'une boîte ! On y dessine également des trous, afin que le mouton puisse respirer. Nous appelons plusieurs fois cette méthode pour dessiner plusieurs moutons.
 
