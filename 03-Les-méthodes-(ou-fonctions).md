@@ -54,7 +54,7 @@ void setup() {
 
 Dans l'exemple qui suit, nous allons créer une méthode dessinerMouton() qui contient des instructions pour dessiner un mouton.
 
-![quatre_moutons](https://www.flossmanualsfr.net/processing/_booki/processing/static/Processing-Variables-quatre_moutons-fr-old.png)
+![quatre_moutons](images/methodes_02.png)
 
 En fait, ce mouton est caché dans une boîte, alors on ne voit qu'une boîte ! On y dessine également des trous, afin que le mouton puisse respirer. Nous appelons plusieurs fois cette méthode pour dessiner plusieurs moutons.
 
@@ -127,7 +127,7 @@ dessinerMouton();
 ```
 Chaque fois que Processing tombe sur le mot dessinerMouton(), il vérifie si ce mot existe en tant que méthode quelque part dans le programme. Si cette méthode existe, il fait un détour par cette méthode et fait tout ce qui s'y trouve.
 
-![illustration_appel_methode.png](https://www.flossmanualsfr.net/processing/_booki/processing/static/Processing-methodes-illustration_appel_methode-fr-old.png)
+![illustration_appel_methode.png](images/methodes_03.png)
 
 S'il ne trouve pas cette méthode — et qu'elle n'existe pas ailleurs dans la liste des fonctionnalités proposées directement par Processing —, votre programme s'arrêtera avec une erreur d'exécution.
 
@@ -192,7 +192,7 @@ int mutliplier(int a, int b) {
 ```
 Notez que c'est la position des arguments qui détermine quelle valeur sera affectée à quel argument.
 
-##multiplier
+![multiplier](images/methodes_04.png)
 
 Pour résumer notre exemple, on a créé une méthode qui retourne le résultat de la multiplication de ses deux arguments. Un commentaire précède la définition de la méthode (une bonne pratique de programmation pour se rappeler ultérieurement de la fonction d'un morceau de code).
 ```Processing
@@ -211,7 +211,7 @@ void setup() {
 ```
 La console de Processing affichera :
 
-multip_result.tiff
+![multip_result.tiff]((images/methodes_05.png)
 
 ##La portée des variables
 
@@ -232,7 +232,7 @@ void draw() {
 ```
 En lançant l'exécution du programme ci-dessus, la console de Processing affichera le message d'erreur suivant :
 
-var_error.tiff
+![var_error.tiff](images/methodes_01.png)
 
 Pour qu'une variable soit accessible à tout votre programme il faut la déclarer en en-tête comme ceci :
 
