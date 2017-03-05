@@ -70,7 +70,7 @@ for (int i = 0; i < 5; i = i + 1) {
 
 Les boucles peuvent s'imbriquer les une dans les autres. Cette technique permet de rapidement passer à des visualisations à deux, voir trois dimensions. Lorsqu'on imbrique des boucles, il faut prendre garde au nom que l'on donne à la variable de chaque boucle. En effet si elles se nomment toutes i, le programme va mélanger les boucles. Chaque variable de chaque boucle doit avoir un nom propre. Par exemple : i, j, k, etc. ou si elles sont liées à des dimensions : x, y et z.
 
-##Boucle de départ
+Boucle de départ
 
 ![Boucle5](images/boucles_05.png)
 
