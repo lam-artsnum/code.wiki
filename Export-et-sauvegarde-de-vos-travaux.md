@@ -8,14 +8,15 @@ Il existe différentes façon d'exporter une image. La fonction "save" est la pl
 
 Vosu pouvez également conditionner l'export d'une image, à une pression sur la barre d'espace par exemple. Ceci peut vous permettre de ne pas multiplier les fichiers inutiles. 
 
-`if (keyPressed) {
+```Processing
+if (keyPressed) {
 save("diagonal.png");
-}`
+}
+```
 
 https://processing.org/reference/keyPressed.html
 
 Attention: cette dernière façon de faire ne fonctionnera que si la condition peut être vérifiée et qu'une boucle est donc active..
-
 
 ```processing
 void setup() {
@@ -30,6 +31,23 @@ void keyPressed() {
   exit();
 }
 ```
+Dans cet exemple également, chaque fichier enregistré portera le nom "diagonal.png" et écrasera le précédent sans aucune forme d'avertissement.   
+Afin de pouvoir enregistrer votre fichier sous un nom différent chaque fois que vous pressez une touche (ou à chaque boucle, ou chaque fois que vous le désirez..), il vous faudra y intégrer l'une ou l'autre variable. La solution suivante pourrait être une solution:
+
+```processing
+void setup() {
+  size(600,400);
+}
+void draw() {
+  background(255);
+  rect(50,50,mouseX,mouseY);
+}
+void keyPressed() {
+  save("nomPrenom-"+hour()+"-"+minute()+"-"+second()+".png");
+  exit();
+}
+```
+Ce qui devrait donner **doeJohn-10-22-56.png** et a toutes les choses d'être différent de vos autres fichiers.
 
 + [Output vers un fichier txt](https://processing.org/reference/createWriter_.html) 
 
