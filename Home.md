@@ -21,6 +21,8 @@ Il est important de noter que **ce workshop s'adresse à tous** les étudiants d
 
 ![Sol LeWitt](https://mc560.files.wordpress.com/2016/08/lewitt.jpg)
 
+> Aymeraude
+
 ```Processing
 int xPoints[] = new int [50];
 int yPoints[] = new int [50];
