@@ -13,9 +13,10 @@ Peter Fischli & David Weiss
 + [[Pourquoi différent langages? Un rapide panorama des principaux langages dont vous entendrez parler: HTML, CSS, Javascript, PHP, Python.. mais aussi Graphviz (.dot), Markdown, MediaWiki...|Hello world]];
 + Code et création visuelle: quelques cas et exemples
 + [Sol Le witt](https://www.google.be/search?espv=2&biw=1020&bih=803&tbm=isch&sa=1&q=sol+le+witt+wall+drawing+&oq=sol+le+witt+wall+drawing+&gs_l=img.3...13444.13444.0.13581.0.0.0.0.0.0.0.0..0.0....0...1c.1.64.img..0.0.0.4xKywaEGZVc), Baldessari, [Morellet](https://www.youtube.com/watch?v=Cd7-rJ-K0Dc).. (6 répartitions aléatoires de 4 carrés noirs et blanc d'après les chiffres pairs et impairs du nombre PI)+ [Allan McCollum](http://theshapesproject.com/)- [The Shapes project](http://www.micheledidier.com/index.php/fr/mfc-expositions/mfc-archives/mfc-exposition-allan-mccollum.html)+ [ceci](http://allanmccollum.net/allanmcnyc/gasparina/mccollum_gasparina.html)
-+ Concrètement: Les outils du workshop (page web, Pinterest)
-+ Les outils, éditeurs etc.
-+ Les ressources (Référence Processing, Floss Manuals, Daniel Shiffman..)
++ Concrètement: Les outils du workshop
+    + page web, memo
+    + Les outils, éditeurs etc.
+    + Les ressources (Référence Processing, Floss Manuals, Daniel Shiffman..)
 + Showcase ([Prototyp-o](https://framablog.org/2014/04/22/prototypo-vos-polices-sur-mesure/) + [ici](https://www.prototypo.io/), [MIT id](http://www.thegreeneyl.com/mit-media-lab-identity-1), [Fragmanted memory](https://phillipstearns.wordpress.com/fragmented-memory/), [Fluid Leaves](http://reinoudvanlaar.nl/project/leavespattern/), [Ball droppings](http://balldroppings.com/js/), [COP15](http://www.okdeluxe.co.uk/cop15/), [Rafael Rozendaal](http://www.newrafael.com/complex-computational-compositions/),Etc..+ Particles..)
 + Les [librairies](https://processing.org/reference/libraries/)
 + [References](https://processing.org/reference/), [[ressources]] et documentation. [Floss](https://www.flossmanualsfr.net/), [Open Processing](https://www.openprocessing.org/), [Learning Processing](http://learningprocessing.com/examples/chp05/example-05-03-rollovers)
