@@ -52,7 +52,7 @@ void draw() {
   //Boucle du programme. Se joue en boucle.
 }
 ```
-![La boucle draw](images/draw.png)
+![La boucle draw](https://www.flossmanualsfr.net/processing/_booki/processing/static/Processing-Draw-illustration_draw-fr-old.png)
 Ou, un peu plus complexe:   
 
 ```processing
