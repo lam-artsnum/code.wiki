@@ -53,7 +53,6 @@ void draw() {
   //Boucle du programme. Se joue en boucle.
 }
 ```
-![La boucle draw](https://www.flossmanualsfr.net/processing/_booki/processing/static/Processing-Draw-illustration_draw-fr-old.png)
 Ou, un peu plus complexe:   
 
 ```processing
@@ -83,6 +82,7 @@ void draw() {
   }
 }
 ```
+![La boucle draw](https://www.flossmanualsfr.net/processing/_booki/processing/static/Processing-Draw-illustration_draw-fr-old.png)
 
 ![](https://twenty2.net/wordpress/wp-content/uploads/2012/08/8_22_12_sol_sign.jpg)
 
