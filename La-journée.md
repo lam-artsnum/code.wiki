@@ -52,6 +52,7 @@ void draw() {
   //Boucle du programme. Se joue en boucle.
 }
 ```
+![La boucle draw](images/draw.png)
 Ou, un peu plus complexe:   
 
 ```processing
