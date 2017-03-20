@@ -1,7 +1,7 @@
 Lorsque vous créez et sauvez un sketch Processing, Processing vous crée un dossier (portant le nom que vous avez donné à votre sketch) dnas le répertoire "Processing", lui-même dans le répertoire "Documents".   
 En fin de journée, déplacez tous vos travaux et images dans votre répertoire personnel (voir ci-dessous).
 
-##Remise de vos travaux
+## Remise de vos travaux
 + Créez un dossier dans votre dossier "Documents".
 + Nommez votre dossier comme suit:**_nom-prenom**    
 + n'utilisez pas d'espace, d'accents ou de caractères spéciaux dans vos noms de fichiers ou de dossiers.
