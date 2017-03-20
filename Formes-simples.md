@@ -9,7 +9,7 @@ Au centre d'un canevas de 800x500px, créez une ou plusieurs formes simples, col
 Exportez cette image au format PNG. Commencez par un dessin sur papier. Listez les instructions que vous allez devoir communiquer à la machine avant de commencer à coder.
 
 ## Deuxième partie
-Créez un programme qui génère à chaque boucle une forme ou un drapeau aléatoire (à l'aide de la fonction [random()](https://processing.org/reference/random_.html) ). 
+Créez un programme qui génère à chaque boucle une forme ou un drapeau aléatoire (à l'aide des variables et de fonctions comme [random()](https://processing.org/reference/random_.html) ou [noise()](https://processing.org/reference/noise_.html) ). 
 Chaque item doit être sauvé au format PNG. Veillez à générer des noms de fichiers différents à chaque boucle. Dans le cas contraire, Processing écrasera systématiquement vos anciens fichiers avec le dernier. **frameCount** est très pratique pour cela
 
 ## Notions mises en oeuvre
