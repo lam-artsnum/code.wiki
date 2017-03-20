@@ -6,7 +6,7 @@
 
 ## Première partie
 Au centre d'un canevas de 800x500px, créez une ou plusieurs formes simples, colorées, avec contour ou non.
-Exportez cette image au format PNG. Commencez par un dessin sur papier. Listez les instructions que vous allez devoir communiquer à la machine avant de commencer à coder.
+Exportez cette image [au format PNG](https://github.com/lam-artsnum/code/wiki/Export-et-sauvegarde-de-vos-travaux). Commencez par un dessin sur papier. Listez les instructions que vous allez devoir communiquer à la machine avant de commencer à coder.
 
 ## Deuxième partie
 Créez un programme qui génère à chaque boucle une forme ou un drapeau aléatoire (à l'aide des variables et de fonctions comme [random()](https://processing.org/reference/random_.html) ou [noise()](https://processing.org/reference/noise_.html) ). 
