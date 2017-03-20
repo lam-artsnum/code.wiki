@@ -1,4 +1,4 @@
-#En PNG (bitmap)
+# En PNG (bitmap)
 
 nicolasbieva@gmail.com
 
@@ -53,7 +53,7 @@ Ce qui devrait donner **doeJohn-10-22-56.png** et a toutes les choses d'être di
 
 `Ex. Texte`
 
-#Au format PDF (vectoriel)
+# Au format PDF (vectoriel)
 
 L'export en PDF nécessite une opération supplémentaire, à savoir l'importation d'une librairie dans votre sketch.
 Le PDF étant un format vectoriel, il aura l'avantage de pouvoir être exploité et retravaillé directement dans un logiciel de dessin vectoriel tels Illustrator ou Inkscape.
