@@ -6,7 +6,7 @@ Peter Fischli & David Weiss
 ![](http://nicolasbieva.be/wp-content/uploads/2016/10/svg.png)   
 [SVG](https://fr.wikipedia.org/wiki/Scalable_Vector_Graphics)
 
-#Le code?
+# Le code?
 + Les objectifs du workshop
 + le déroulement de la journée
 + Qu'entend-t-on par 'code' ?
@@ -30,9 +30,9 @@ Peter Fischli & David Weiss
 Design by numbers    
   
 
-#Processing    
+# Processing    
 
-###Introduction 
+### Introduction 
 + Processing et P5js, une filiation.. ([Processing](https://en.wikipedia.org/wiki/Processing_(programming_language)), [P5js](https://p5js.org/reference/), [Arduino (Genuino)](https://blog.arduino.cc/wp-content/uploads/2016/03/after.png)..) [Paul Rand](https://en.wikipedia.org/wiki/Paul_Rand) / [Ikko Tanaka](https://www.google.be/search?q=ikko+tanaka&espv=2&biw=2550&bih=1320&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjLuY-t1srPAhWJrxoKHdyPAagQ_AUIBigB) > John Maeda (Design by numbers) > Ben Fry & Casey Reas (Processing) > Lauren McCarthy (P5js)
 + Qu'est-ce que Processing?
 + Installer Processing (+ versions)
@@ -86,7 +86,7 @@ void draw() {
 
 ![](https://twenty2.net/wordpress/wp-content/uploads/2012/08/8_22_12_sol_sign.jpg)
 
-###Formes simples   
+### Formes simples   
 + Le système de coordonnées
 + Formes simples et premières variables (line, rect, ellipse..) + [Shapes](https://processing.org/reference/beginShape_.html)
 + Courbes de Bezier
@@ -104,7 +104,7 @@ void draw() {
 }
 ```
 
-###Couleur
+### Couleur
 + Couleurs (rgba, stroke, fill, srokeWeight, smooth)
 + La transparence
 + Random
@@ -114,7 +114,7 @@ void draw() {
 
 ![](http://md1.libe.com/photo/662299-card31.jpg?modified_at=1405084608&width=750)
 
-###Variables, conditions, opérateurs logiques (Introduction)
+### Variables, conditions, opérateurs logiques (Introduction)
 + Les variables (déclaration, assignation, variables natives, PImage..) - int, float, color, string...
 + [Les conditions et opérateurs logiques](https://fr.flossmanuals.net/processing/les-conditions/)
 + keyPressed, [Save](https://processing.org/reference/save_.html) (save("nomPrenom-option.png");)
@@ -123,7 +123,7 @@ void draw() {
 
 + [Time Remap](https://vimeo.com/7878518)
 
-###Boucles
+### Boucles
 + [Les boucles](https://fr.flossmanuals.net/processing/les-repetitions/) (for, while..), à partir du damier
 + Interactivité (mouseX, mouseY, mousePressed, keyboard functions, sound, video..)
 + Le texte
@@ -131,7 +131,7 @@ void draw() {
 + Les tableaux
 + Les méthodes
 
-###Pour aller plus loin
+### Pour aller plus loin
 + Processing, le code comme outil de création
 + Learning Processing
 + P5js
