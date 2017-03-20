@@ -21,7 +21,6 @@ Il est important de noter que **ce workshop s'adresse à tous** les étudiants d
 
 ![Sol LeWitt](https://mc560.files.wordpress.com/2016/08/lewitt.jpg)
 
-- Conservation et restauration des œuvres d’art B2, Design textile B2 et Stylisme et création de mode B2
 > Aymeraude
 
 ```Processing
