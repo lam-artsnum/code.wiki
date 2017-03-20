@@ -10,7 +10,7 @@ Vosu pouvez également conditionner l'export d'une image, à une pression sur la
 
 ```Processing
 if (keyPressed) {
-save("diagonal.png");
+save("ellipse-"+frameCount+".png");
 }
 ```
 
