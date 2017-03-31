@@ -1,4 +1,4 @@
-#Outils/softwares
+# Outils/softwares
 + [Processing](https://processing.org/) + [Reference](https://processing.org/reference/) + [on Github](https://github.com/processing)
 + P5js (Github: https://github.com/processing/p5.js)
 + [Feuille de papier](https://fr.wikipedia.org/wiki/Format_de_papier), [crayon](https://fr.wikipedia.org/wiki/Crayon) ou [stylo](http://bit.ly/2dJqsug)
@@ -9,7 +9,7 @@
 + GraphViz
 + Markdown (syntaxe) > [Plus d'info](https://github.com/nbieva/getting-started/wiki/Markdown)
 
-#Librairies intéressantes..
+# Librairies intéressantes..
 + Pour exporter au [format PDF](https://processing.org/reference/libraries/pdf/index.html)
 + Pour capturer/travailler/interagir avec [du son](https://processing.org/reference/libraries/sound/index.html)
 + Pour capturer/travailler/interagir avec [de la video](https://processing.org/reference/libraries/video/index.html)
@@ -21,7 +21,7 @@
 + [P5js](https://p5js.org/) est une librairie JavaScript, basée sur la philosophie et l'interface de Processing. Le langage diffère légèrement mais offre l'immense intérêt de ne devoir installer aucun programme ou plugin pour jouer vos sketches et d'être interprété directement par les navigateurs récents. Vous n'aurez aucune difficulté à passer de Processing à ceci.
 + [Processing for Android](http://android.processing.org/) (pas tout à fait un librairie...)
 
-#Tutoriels
+# Tutoriels
 + Ligne de commande
 + Floss
 + [Learning Processing](http://learningprocessing.com/)
@@ -38,7 +38,7 @@
 + http://p5art.tumblr.com/tutorials
 + Où apprendre?
 
-#Liens
+# Liens
 + [Arduino] (http://www.arduino.org/) + [TED](https://www.youtube.com/watch?v=UoBUXOOdLXY)
 + http://playingwithpixels.gildasp.fr/
 + https://vimeo.com/7878518
@@ -50,12 +50,12 @@
 + Rappel sur les librairies
 + [Hello World!](https://vimeo.com/74725118), un film à propos de Processing
 
-#Autres liens
+# Autres liens
 + [Couleurs du web](https://fr.wikipedia.org/wiki/Couleur_du_Web) et [Gestion des couleurs](http://www.guide-gestion-des-couleurs.com/introduction-gestion-des-couleurs.html)
 + [Le métier Jacquard](https://fr.wikipedia.org/wiki/M%C3%A9tier_Jacquard) + [ceci](https://www.youtube.com/watch?v=eE5wxtaIcEY)
 + [Playing with pixels](http://playingwithpixels.gildasp.fr/)
 
-#Showcase
+# Showcase
 + http://www.aether.hu/pgl/paris300.html
 + http://reas.com/
 + http://jk-lee.com/aerial-bold-project/
