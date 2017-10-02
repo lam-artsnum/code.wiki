@@ -74,7 +74,7 @@ void draw() {
   rectMode(CENTER);
   rect(width/2, height/2, largeur, hauteur);
   if (keyPressed) {
-    largeur = largeur+1;
+    largeur += 1;
     hauteur += 1;
   } else if (mousePressed) { 
     largeur -= 1;
