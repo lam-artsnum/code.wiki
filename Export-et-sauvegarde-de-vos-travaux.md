@@ -47,7 +47,7 @@ void keyPressed() {
   exit();
 }
 ```
-Ce qui devrait donner **doeJohn-10-22-56.png** et a toutes les choses d'être différent de vos autres fichiers.
+Ce qui devrait donner **doeJohn-10-22-56.png** et a toutes les chances d'être différent de vos autres fichiers.
 
 + [Output vers un fichier txt](https://processing.org/reference/createWriter_.html) 
 
