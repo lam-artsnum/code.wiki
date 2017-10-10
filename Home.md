@@ -2,7 +2,7 @@
 
 # code.weweb.be
 
-## [Formulaire](https://docs.google.com/forms/d/16CEuvrCkOgPcz0XEdDmfNSKWlPMCgPKp9xmQTBdpPSg/edit?usp=sharing)
+## [Formulaire](https://docs.google.com/forms/d/e/1FAIpQLScBFk_Z1yDa5Vd-8_4YAzyY6zr3lOHuOYgCd5Zxl_HdRhOyNg/viewform)
 
 > "Drawing is a verb"   
 > [Richard Serra](http://www.moma.org/explore/inside_out/2011/10/20/to-collect)
