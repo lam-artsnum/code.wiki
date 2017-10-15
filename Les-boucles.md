@@ -27,7 +27,7 @@ for (int i = 0; i < 100; i = i + 10) {
 }
 ```
 
-##La boucle for
+## La boucle for
 
 Ce type de boucle permet de répéter une série d'instructions un nombre de fois défini. Elle incorpore une variable qui va s'incrémenter à chaque passage dans la boucle. On utilise souvent i comme nom pour la variable interne de la boucle. Elle comprend : un nombre de départ, un nombre maximal et une incrémentation. Sa syntaxe est la suivante : for (int i = NombreDeDépart; i < NombreMaximal; i = i + INCREMENT) { }.
 
@@ -43,7 +43,7 @@ for (int i = 0; i < width; i = i + 15) {
 }
 ```
 
-##Les compteurs
+## Les compteurs
 
 Jusqu'à maintenant, nous avons utilisé les boucles for de manière à ce que la variable interne de la boucle soit directement exploitable. Dans l'exemple précédent, elle nous donne immédiatement la valeur exacte de la position sur l'axe x du rectangle à dessiner.
 
@@ -68,7 +68,7 @@ for (int i = 0; i < 5; i = i + 1) {
 }
 ```
 
-##Imbriquer des boucles
+## Imbriquer des boucles
 
 Les boucles peuvent s'imbriquer les une dans les autres. Cette technique permet de rapidement passer à des visualisations à deux, voir trois dimensions. Lorsqu'on imbrique des boucles, il faut prendre garde au nom que l'on donne à la variable de chaque boucle. En effet si elles se nomment toutes i, le programme va mélanger les boucles. Chaque variable de chaque boucle doit avoir un nom propre. Par exemple : i, j, k, etc. ou si elles sont liées à des dimensions : x, y et z.
 
@@ -84,7 +84,7 @@ for (int x = 0; x < 6; x = x + 1) {
 }
 ```
 
-##Deux boucles
+## Deux boucles
 ![Boucle6](images/boucles_06.png)
 ```Processing
 translate(7, 7);
@@ -99,7 +99,7 @@ for (int y = 0; y < 6; y = y + 1) {
 }
 ```
 
-##Trois boucles
+## Trois boucles
 Dans cet exemple nous introduisons un espace 3D. Pour placer nos rectangles dans la profondeur, nous devons utiliser la méthode translate().
 
 ![Boucle7](images/boucles_07.png)
@@ -123,7 +123,7 @@ for (int z = 0; z < 6; z = z + 1) {
 }
 ```
 
-##Variations
+## Variations
 Voici une série de variations des exemples ci-dessous qui utilisent les méthodes fill(), scale() ou rotate(). A vous d'expérimenter les transformations au sein de boucles.
 
  ![samples](images/boucles_08.png)
