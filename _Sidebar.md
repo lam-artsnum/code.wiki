@@ -9,6 +9,7 @@
 * [[Ressources]]
 * [[Inspirations]]
 * [[Repères]]
+    * [[La typographie]]
     * [[Les variables]]
     * [[Les conditions]]
     * [[Les boucles]]
