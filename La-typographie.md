@@ -1,6 +1,6 @@
 Ce chapitre va vous permettre de personnaliser l'usage des textes dans Processing en utilisant des polices de caractères alternatives.
 
-La forme des mots
+## La forme des mots
 
 Si nous voulons dessiner avec une autre forme typographique que celle définie par défaut, il faut effectuer quelques étapes préalables :
 
@@ -8,7 +8,8 @@ Convertir une police de caractères en un format de fichier compatible avec Proc
 importer ce fichier dans le code du programme (ce fichier comporte toutes les informations graphiques décrivant l'apparence de la police utilisée) ;
 sélectionner cette police et l'activer dans notre programme ;
 dessiner du texte dans notre sketch à l'aide des instructions appropriées pour que le résultat s'affiche dans la fenêtre de visualisation de Processing.
-Importer une police de caractères
+
+## Importer une police de caractères
 
 Pour dessiner du texte dans notre fenêtre de visualisation, il faut choisir tout d'abord son apparence, en indiquant sa police de caractères. Pour bien réussir cette étape, nous vous recommandons de sauvegarder d'abord votre sketch dans votre dossier de travail (voir chapitre Bases de Processing). Une fois notre sketch sauvegardé, nous allons sélectionner, dans le menu Tools, l'action Create Font...
 
@@ -34,7 +35,7 @@ Cette action fera apparaître le dossier « data » dans lequel notre police a �
 
 Dossier Data Font
 
-Dessiner une phrase
+## Dessiner une phrase
 
 Nous allons enfin dessiner avec notre police. Pour cela, il faut faire trois choses :
 
@@ -69,7 +70,7 @@ Enfin, nous dessinons une petite phrase et indiquons la position {x,y} où notre
 
 Sketch texte salut tout le monde avec point x,y
 
-Point d'origine
+## Point d'origine
 
 Pour rendre plus clair le rapport entre la position {x,y} de notre message et sa forme typographique, nous avons également dessiné dans l'illustration ci-dessus une petite croix pour rendre plus explicite la façon dont Processing positionne l'écriture :
 ```Processing
